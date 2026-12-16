@@ -1,126 +1,126 @@
 [
   {
+    "sw_code": "801780",
+    "sw_name": "银行",
+    "sw_level": "l1",
+    "trade_date": "2026-12-15",
+    "n_stocks": 42,
+    "n_with_data": 42,
+    "avg_pct_change": -0.11,
+    "vs_market_pct": 0.21,
+    "up_count": 15,
+    "down_count": 24,
+    "up_ratio": 35.7,
+    "med_pe": 6.37,
+    "med_pb": 0.56,
+    "total_mv": 1703999788.36,
+    "avg_mv": 40571423.53,
+    "total_amount": 27223903.75,
+    "composite_score": 69.4,
+    "heat_label": "warm",
+    "score_valuation": 92.0,
+    "score_turnover": 69.3,
+    "score_up_ratio": 46.9,
+    "top_gainers": [
+      {
+        "stock_code": "sh600000",
+        "stock_name": "",
+        "pct_change": 1.38
+      },
+      {
+        "stock_code": "sh601528",
+        "stock_name": "",
+        "pct_change": 1.28
+      },
+      {
+        "stock_code": "sz002966",
+        "stock_name": "",
+        "pct_change": 1.26
+      }
+    ],
+    "top_losers": [
+      {
+        "stock_code": "sh601328",
+        "stock_name": "",
+        "pct_change": -1.41
+      },
+      {
+        "stock_code": "sh601169",
+        "stock_name": "",
+        "pct_change": -1.29
+      },
+      {
+        "stock_code": "sh600036",
+        "stock_name": "",
+        "pct_change": -1.28
+      }
+    ],
+    "index_close": 4378.98,
+    "index_pct_change": -0.56,
+    "index_pe": 7.83,
+    "index_pe_ttm": 7.61,
+    "index_pb": 0.72,
+    "index_div_yield": 4.85,
+    "rank": 1
+  },
+  {
     "sw_code": "801125",
     "sw_name": "白酒",
     "sw_level": "l2",
-    "trade_date": "2026-12-14",
+    "trade_date": "2026-12-15",
     "n_stocks": 19,
     "n_with_data": 19,
-    "avg_pct_change": 1.15,
-    "vs_market_pct": 0.4,
-    "up_count": 14,
-    "down_count": 5,
-    "up_ratio": 73.7,
-    "med_pe": 27.6,
-    "med_pb": 2.45,
-    "total_mv": 284314326.37,
-    "avg_mv": 14963911.91,
-    "total_amount": 16297276.57,
-    "composite_score": 81.1,
-    "heat_label": "hot",
-    "score_valuation": 81.4,
-    "score_turnover": 90.7,
-    "score_up_ratio": 71.0,
+    "avg_pct_change": -2.3,
+    "vs_market_pct": -1.98,
+    "up_count": 1,
+    "down_count": 18,
+    "up_ratio": 5.3,
+    "med_pe": 27.18,
+    "med_pb": 2.39,
+    "total_mv": 281066434.51,
+    "avg_mv": 14792970.24,
+    "total_amount": 14765380.55,
+    "composite_score": 61.0,
+    "heat_label": "warm",
+    "score_valuation": 76.9,
+    "score_turnover": 82.8,
+    "score_up_ratio": 23.4,
     "top_gainers": [
       {
         "stock_code": "sz002304",
         "stock_name": "",
-        "pct_change": 3.5
+        "pct_change": 0.13
       },
       {
-        "stock_code": "sz000860",
+        "stock_code": "sh600519",
         "stock_name": "",
-        "pct_change": 2.93
+        "pct_change": -0.96
       },
       {
-        "stock_code": "sz002646",
+        "stock_code": "sz000858",
         "stock_name": "",
-        "pct_change": 2.91
+        "pct_change": -1.02
       }
     ],
     "top_losers": [
-      {
-        "stock_code": "sh600809",
-        "stock_name": "",
-        "pct_change": -1.53
-      },
-      {
-        "stock_code": "sz000596",
-        "stock_name": "",
-        "pct_change": -0.47
-      },
       {
         "stock_code": "sz000995",
         "stock_name": "",
-        "pct_change": -0.31
+        "pct_change": -6.02
+      },
+      {
+        "stock_code": "sh603919",
+        "stock_name": "",
+        "pct_change": -5.11
+      },
+      {
+        "stock_code": "sh603198",
+        "stock_name": "",
+        "pct_change": -3.6
       }
     ],
-    "index_close": null,
-    "index_pct_change": null,
-    "index_pe": null,
-    "index_pe_ttm": null,
-    "index_pb": null,
-    "index_div_yield": null,
-    "rank": 1
-  },
-  {
-    "sw_code": "801780",
-    "sw_name": "银行",
-    "sw_level": "l1",
-    "trade_date": "2026-12-14",
-    "n_stocks": 42,
-    "n_with_data": 42,
-    "avg_pct_change": -0.2,
-    "vs_market_pct": -0.95,
-    "up_count": 21,
-    "down_count": 21,
-    "up_ratio": 50.0,
-    "med_pe": 6.42,
-    "med_pb": 0.56,
-    "total_mv": 1716010705.76,
-    "avg_mv": 40857397.76,
-    "total_amount": 38595011.34,
-    "composite_score": 80.9,
-    "heat_label": "hot",
-    "score_valuation": 94.5,
-    "score_turnover": 90.7,
-    "score_up_ratio": 57.6,
-    "top_gainers": [
-      {
-        "stock_code": "sh601818",
-        "stock_name": "",
-        "pct_change": 2.85
-      },
-      {
-        "stock_code": "sh601916",
-        "stock_name": "",
-        "pct_change": 2.33
-      },
-      {
-        "stock_code": "sh601229",
-        "stock_name": "",
-        "pct_change": 0.95
-      }
-    ],
-    "top_losers": [
-      {
-        "stock_code": "sh601988",
-        "stock_name": "",
-        "pct_change": -2.41
-      },
-      {
-        "stock_code": "sh601658",
-        "stock_name": "",
-        "pct_change": -2.29
-      },
-      {
-        "stock_code": "sh601009",
-        "stock_name": "",
-        "pct_change": -2.24
-      }
-    ],
-    "index_close": null,
-    "index_pct_change": null,
+    "index_close": 41659.73,
+    "index_pct_change": -1.15,
     "index_pe": null,
     "index_pe_ttm": null,
     "index_pb": null,
@@ -128,255 +128,255 @@
     "rank": 2
   },
   {
-    "sw_code": "801120",
-    "sw_name": "食品饮料",
+    "sw_code": "801950",
+    "sw_name": "煤炭",
     "sw_level": "l1",
-    "trade_date": "2026-12-14",
-    "n_stocks": 122,
-    "n_with_data": 122,
-    "avg_pct_change": 0.63,
-    "vs_market_pct": -0.12,
-    "up_count": 78,
-    "down_count": 41,
-    "up_ratio": 63.9,
-    "med_pe": 27.5,
-    "med_pb": 2.32,
-    "total_mv": 427045323.83,
-    "avg_mv": 3500371.51,
-    "total_amount": 44899814.83,
-    "composite_score": 72.8,
-    "heat_label": "hot",
-    "score_valuation": 48.1,
-    "score_turnover": 99.6,
-    "score_up_ratio": 70.6,
+    "trade_date": "2026-12-15",
+    "n_stocks": 33,
+    "n_with_data": 33,
+    "avg_pct_change": 0.82,
+    "vs_market_pct": 1.14,
+    "up_count": 22,
+    "down_count": 10,
+    "up_ratio": 66.7,
+    "med_pe": 17.19,
+    "med_pb": 1.09,
+    "total_mv": 223079672.24,
+    "avg_mv": 6759990.07,
+    "total_amount": 11176910.44,
+    "composite_score": 50.7,
+    "heat_label": "warm",
+    "score_valuation": 5.5,
+    "score_turnover": 77.3,
+    "score_up_ratio": 69.5,
     "top_gainers": [
       {
-        "stock_code": "sz300915",
-        "stock_name": "",
-        "pct_change": 10.94
-      },
-      {
-        "stock_code": "sh605179",
+        "stock_code": "sh600403",
         "stock_name": "",
         "pct_change": 10.0
       },
       {
-        "stock_code": "sz002840",
+        "stock_code": "sh601666",
         "stock_name": "",
-        "pct_change": 5.75
+        "pct_change": 4.38
+      },
+      {
+        "stock_code": "sh600121",
+        "stock_name": "",
+        "pct_change": 2.9
       }
     ],
     "top_losers": [
       {
-        "stock_code": "sh600381",
+        "stock_code": "sz000723",
         "stock_name": "",
-        "pct_change": -4.49
+        "pct_change": -2.03
       },
       {
-        "stock_code": "sz300146",
+        "stock_code": "sh601225",
         "stock_name": "",
-        "pct_change": -4.14
+        "pct_change": -1.72
       },
       {
-        "stock_code": "sz001318",
+        "stock_code": "sh600758",
         "stock_name": "",
-        "pct_change": -3.77
+        "pct_change": -1.68
       }
     ],
-    "index_close": null,
-    "index_pct_change": null,
-    "index_pe": null,
-    "index_pe_ttm": null,
-    "index_pb": null,
-    "index_div_yield": null,
+    "index_close": 3250.06,
+    "index_pct_change": 0.23,
+    "index_pe": 18.69,
+    "index_pe_ttm": 16.11,
+    "index_pb": 1.81,
+    "index_div_yield": 4.91,
     "rank": 3
+  },
+  {
+    "sw_code": "801120",
+    "sw_name": "食品饮料",
+    "sw_level": "l1",
+    "trade_date": "2026-12-15",
+    "n_stocks": 122,
+    "n_with_data": 122,
+    "avg_pct_change": -2.23,
+    "vs_market_pct": -1.91,
+    "up_count": 8,
+    "down_count": 114,
+    "up_ratio": 6.6,
+    "med_pe": 26.91,
+    "med_pb": 2.29,
+    "total_mv": 421978289.02,
+    "avg_mv": 3458838.43,
+    "total_amount": 35186710.7,
+    "composite_score": 44.1,
+    "heat_label": "warm",
+    "score_valuation": 42.4,
+    "score_turnover": 85.3,
+    "score_up_ratio": 4.6,
+    "top_gainers": [
+      {
+        "stock_code": "sz300973",
+        "stock_name": "",
+        "pct_change": 1.69
+      },
+      {
+        "stock_code": "sh600084",
+        "stock_name": "",
+        "pct_change": 0.83
+      },
+      {
+        "stock_code": "sz002557",
+        "stock_name": "",
+        "pct_change": 0.78
+      }
+    ],
+    "top_losers": [
+      {
+        "stock_code": "sh605179",
+        "stock_name": "",
+        "pct_change": -10.01
+      },
+      {
+        "stock_code": "sh601579",
+        "stock_name": "",
+        "pct_change": -9.99
+      },
+      {
+        "stock_code": "sh600059",
+        "stock_name": "",
+        "pct_change": -7.46
+      }
+    ],
+    "index_close": 15698.75,
+    "index_pct_change": -1.11,
+    "index_pe": 22.34,
+    "index_pe_ttm": 23.53,
+    "index_pb": 4.0,
+    "index_div_yield": 4.22,
+    "rank": 4
   },
   {
     "sw_code": "801160",
     "sw_name": "公用事业",
     "sw_level": "l1",
-    "trade_date": "2026-12-14",
+    "trade_date": "2026-12-15",
     "n_stocks": 137,
     "n_with_data": 137,
-    "avg_pct_change": 2.17,
-    "vs_market_pct": 1.42,
-    "up_count": 116,
-    "down_count": 20,
-    "up_ratio": 84.7,
-    "med_pe": 25.74,
-    "med_pb": 1.45,
-    "total_mv": 418264630.64,
-    "avg_mv": 3053026.5,
-    "total_amount": 37092948.53,
-    "composite_score": 59.5,
+    "avg_pct_change": -0.36,
+    "vs_market_pct": -0.04,
+    "up_count": 51,
+    "down_count": 81,
+    "up_ratio": 37.2,
+    "med_pe": 25.69,
+    "med_pb": 1.42,
+    "total_mv": 417776906.92,
+    "avg_mv": 3049466.47,
+    "total_amount": 39874896.97,
+    "composite_score": 43.4,
     "heat_label": "warm",
-    "score_valuation": 39.2,
-    "score_turnover": 46.8,
-    "score_up_ratio": 92.4,
+    "score_valuation": 38.2,
+    "score_turnover": 53.8,
+    "score_up_ratio": 38.1,
     "top_gainers": [
       {
         "stock_code": "sh600719",
         "stock_name": "",
-        "pct_change": 10.06
-      },
-      {
-        "stock_code": "sh600726",
-        "stock_name": "",
-        "pct_change": 10.05
-      },
-      {
-        "stock_code": "sh605011",
-        "stock_name": "",
         "pct_change": 10.03
+      },
+      {
+        "stock_code": "sz000593",
+        "stock_name": "",
+        "pct_change": 10.02
+      },
+      {
+        "stock_code": "sh600903",
+        "stock_name": "",
+        "pct_change": 10.02
       }
     ],
     "top_losers": [
       {
-        "stock_code": "sz300483",
+        "stock_code": "sh600505",
         "stock_name": "",
-        "pct_change": -1.61
+        "pct_change": -10.01
       },
       {
-        "stock_code": "sz003816",
+        "stock_code": "sz002015",
         "stock_name": "",
-        "pct_change": -1.44
+        "pct_change": -9.94
       },
       {
-        "stock_code": "sh600803",
+        "stock_code": "sz001258",
         "stock_name": "",
-        "pct_change": -1.43
+        "pct_change": -9.18
       }
     ],
-    "index_close": null,
-    "index_pct_change": null,
-    "index_pe": null,
-    "index_pe_ttm": null,
-    "index_pb": null,
-    "index_div_yield": null,
-    "rank": 4
-  },
-  {
-    "sw_code": "801950",
-    "sw_name": "煤炭",
-    "sw_level": "l1",
-    "trade_date": "2026-12-14",
-    "n_stocks": 33,
-    "n_with_data": 33,
-    "avg_pct_change": 1.43,
-    "vs_market_pct": 0.68,
-    "up_count": 27,
-    "down_count": 6,
-    "up_ratio": 81.8,
-    "med_pe": 16.94,
-    "med_pb": 1.07,
-    "total_mv": 222180836.03,
-    "avg_mv": 6732752.61,
-    "total_amount": 11839935.98,
-    "composite_score": 54.6,
-    "heat_label": "warm",
-    "score_valuation": 3.8,
-    "score_turnover": 76.8,
-    "score_up_ratio": 83.2,
-    "top_gainers": [
-      {
-        "stock_code": "sh600408",
-        "stock_name": "",
-        "pct_change": 6.16
-      },
-      {
-        "stock_code": "sh600758",
-        "stock_name": "",
-        "pct_change": 4.56
-      },
-      {
-        "stock_code": "sh601918",
-        "stock_name": "",
-        "pct_change": 4.26
-      }
-    ],
-    "top_losers": [
-      {
-        "stock_code": "sz000937",
-        "stock_name": "",
-        "pct_change": -4.87
-      },
-      {
-        "stock_code": "sh601088",
-        "stock_name": "",
-        "pct_change": -1.63
-      },
-      {
-        "stock_code": "sh601225",
-        "stock_name": "",
-        "pct_change": -0.85
-      }
-    ],
-    "index_close": null,
-    "index_pct_change": null,
-    "index_pe": null,
-    "index_pe_ttm": null,
-    "index_pb": null,
-    "index_div_yield": null,
+    "index_close": 2415.42,
+    "index_pct_change": -0.12,
+    "index_pe": 18.48,
+    "index_pe_ttm": 22.95,
+    "index_pb": 1.69,
+    "index_div_yield": 2.7,
     "rank": 5
   },
   {
-    "sw_code": "801180",
-    "sw_name": "房地产",
-    "sw_level": "l1",
-    "trade_date": "2026-12-14",
-    "n_stocks": 94,
-    "n_with_data": 94,
-    "avg_pct_change": 0.56,
-    "vs_market_pct": -0.19,
-    "up_count": 63,
-    "down_count": 22,
-    "up_ratio": 67.0,
-    "med_pe": 32.41,
-    "med_pb": 1.05,
-    "total_mv": 85074292.47,
-    "avg_mv": 905045.66,
-    "total_amount": 13449358.38,
-    "composite_score": 42.2,
-    "heat_label": "warm",
-    "score_valuation": 22.8,
-    "score_turnover": 33.3,
-    "score_up_ratio": 70.6,
+    "sw_code": "801194",
+    "sw_name": "保险",
+    "sw_level": "l2",
+    "trade_date": "2026-12-15",
+    "n_stocks": 5,
+    "n_with_data": 5,
+    "avg_pct_change": -2.76,
+    "vs_market_pct": -2.44,
+    "up_count": 0,
+    "down_count": 5,
+    "up_ratio": 0.0,
+    "med_pe": null,
+    "med_pb": null,
+    "total_mv": 271723485.16,
+    "avg_mv": 54344697.03,
+    "total_amount": 8083150.24,
+    "composite_score": 37.7,
+    "heat_label": "cold",
+    "score_valuation": null,
+    "score_turnover": 39.1,
+    "score_up_ratio": 36.4,
     "top_gainers": [
       {
-        "stock_code": "sh600376",
+        "stock_code": "sh601336",
         "stock_name": "",
-        "pct_change": 10.08
+        "pct_change": -1.22
       },
       {
-        "stock_code": "sh600173",
+        "stock_code": "sh601319",
         "stock_name": "",
-        "pct_change": 9.96
+        "pct_change": -2.21
       },
       {
-        "stock_code": "sz002208",
+        "stock_code": "sh601318",
         "stock_name": "",
-        "pct_change": 4.06
+        "pct_change": -2.55
       }
     ],
     "top_losers": [
       {
-        "stock_code": "sz000656",
+        "stock_code": "sh601601",
         "stock_name": "",
-        "pct_change": -10.34
+        "pct_change": -5.24
       },
       {
-        "stock_code": "sz000838",
+        "stock_code": "sh601628",
         "stock_name": "",
-        "pct_change": -10.11
+        "pct_change": -2.57
       },
       {
-        "stock_code": "sh600658",
+        "stock_code": "sh601318",
         "stock_name": "",
-        "pct_change": -5.25
+        "pct_change": -2.55
       }
     ],
-    "index_close": null,
-    "index_pct_change": null,
+    "index_close": 1162.73,
+    "index_pct_change": -2.82,
     "index_pe": null,
     "index_pe_ttm": null,
     "index_pb": null,
@@ -387,397 +387,397 @@
     "sw_code": "801730",
     "sw_name": "电力设备",
     "sw_level": "l1",
-    "trade_date": "2026-12-14",
+    "trade_date": "2026-12-15",
     "n_stocks": 379,
     "n_with_data": 379,
-    "avg_pct_change": 1.35,
-    "vs_market_pct": 0.6,
-    "up_count": 305,
-    "down_count": 71,
-    "up_ratio": 80.5,
-    "med_pe": 35.24,
+    "avg_pct_change": 0.24,
+    "vs_market_pct": 0.56,
+    "up_count": 181,
+    "down_count": 192,
+    "up_ratio": 47.8,
+    "med_pe": 35.85,
     "med_pb": 2.21,
-    "total_mv": 568259364.93,
-    "avg_mv": 1499365.08,
-    "total_amount": 100560700.81,
-    "composite_score": 35.5,
+    "total_mv": 568187650.26,
+    "avg_mv": 1499175.86,
+    "total_amount": 93702227.04,
+    "composite_score": 26.8,
     "heat_label": "cold",
-    "score_valuation": 7.2,
-    "score_turnover": 12.7,
-    "score_up_ratio": 86.6,
+    "score_valuation": 8.4,
+    "score_turnover": 19.3,
+    "score_up_ratio": 52.7,
     "top_gainers": [
       {
-        "stock_code": "sz301120",
+        "stock_code": "sz301502",
         "stock_name": "",
-        "pct_change": 19.98
+        "pct_change": 20.01
       },
       {
-        "stock_code": "sz300444",
+        "stock_code": "sz301513",
         "stock_name": "",
-        "pct_change": 13.67
+        "pct_change": 20.0
       },
       {
-        "stock_code": "sz300376",
+        "stock_code": "sz301662",
         "stock_name": "",
-        "pct_change": 11.42
+        "pct_change": 14.77
       }
     ],
     "top_losers": [
       {
-        "stock_code": "sz002630",
-        "stock_name": "",
-        "pct_change": -10.29
-      },
-      {
         "stock_code": "sh600537",
         "stock_name": "",
-        "pct_change": -10.11
+        "pct_change": -10.0
       },
       {
         "stock_code": "sh603778",
         "stock_name": "",
-        "pct_change": -10.08
+        "pct_change": -10.0
+      },
+      {
+        "stock_code": "sz002630",
+        "stock_name": "",
+        "pct_change": -9.84
       }
     ],
-    "index_close": null,
-    "index_pct_change": null,
-    "index_pe": null,
-    "index_pe_ttm": null,
-    "index_pb": null,
-    "index_div_yield": null,
+    "index_close": 6693.03,
+    "index_pct_change": -0.12,
+    "index_pe": 22.57,
+    "index_pe_ttm": 19.82,
+    "index_pb": 2.29,
+    "index_div_yield": 1.86,
     "rank": 7
   },
   {
-    "sw_code": "801150",
-    "sw_name": "医药生物",
+    "sw_code": "801080",
+    "sw_name": "电子",
     "sw_level": "l1",
-    "trade_date": "2026-12-14",
-    "n_stocks": 480,
-    "n_with_data": 480,
-    "avg_pct_change": 0.99,
-    "vs_market_pct": 0.24,
-    "up_count": 375,
-    "down_count": 94,
-    "up_ratio": 78.1,
-    "med_pe": 35.21,
-    "med_pb": 2.15,
-    "total_mv": 635655449.16,
-    "avg_mv": 1324282.19,
-    "total_amount": 70684282.45,
-    "composite_score": 31.7,
+    "trade_date": "2026-12-15",
+    "n_stocks": 495,
+    "n_with_data": 495,
+    "avg_pct_change": 0.78,
+    "vs_market_pct": 1.1,
+    "up_count": 321,
+    "down_count": 160,
+    "up_ratio": 64.8,
+    "med_pe": 51.94,
+    "med_pb": 3.57,
+    "total_mv": 1822584770.81,
+    "avg_mv": 3681989.44,
+    "total_amount": 293336267.63,
+    "composite_score": 24.6,
     "heat_label": "cold",
     "score_valuation": 3.8,
-    "score_turnover": 8.4,
-    "score_up_ratio": 82.8,
+    "score_turnover": 2.9,
+    "score_up_ratio": 66.9,
     "top_gainers": [
       {
-        "stock_code": "sz002432",
+        "stock_code": "sz300046",
         "stock_name": "",
-        "pct_change": 10.0
+        "pct_change": 10.84
       },
       {
-        "stock_code": "sh600566",
+        "stock_code": "sh603316",
         "stock_name": "",
-        "pct_change": 7.51
+        "pct_change": 10.04
       },
       {
-        "stock_code": "sz300485",
+        "stock_code": "sh600877",
         "stock_name": "",
-        "pct_change": 7.12
+        "pct_change": 10.01
       }
     ],
     "top_losers": [
       {
-        "stock_code": "sz300765",
+        "stock_code": "sh688130",
         "stock_name": "",
-        "pct_change": -6.3
+        "pct_change": -20.01
       },
       {
-        "stock_code": "sz301093",
+        "stock_code": "sz300686",
         "stock_name": "",
-        "pct_change": -6.19
+        "pct_change": -15.4
       },
       {
-        "stock_code": "sh688656",
+        "stock_code": "sz002855",
         "stock_name": "",
-        "pct_change": -5.09
+        "pct_change": -9.72
       }
     ],
-    "index_close": null,
-    "index_pct_change": null,
-    "index_pe": null,
-    "index_pe_ttm": null,
-    "index_pb": null,
-    "index_div_yield": null,
+    "index_close": 6407.08,
+    "index_pct_change": 1.12,
+    "index_pe": 68.48,
+    "index_pe_ttm": 31.23,
+    "index_pb": 5.18,
+    "index_div_yield": 0.64,
     "rank": 8
   },
   {
     "sw_code": "801050",
     "sw_name": "有色金属",
     "sw_level": "l1",
-    "trade_date": "2026-12-14",
-    "n_stocks": 140,
-    "n_with_data": 140,
-    "avg_pct_change": 0.93,
-    "vs_market_pct": 0.18,
-    "up_count": 110,
-    "down_count": 26,
-    "up_ratio": 78.6,
-    "med_pe": 23.15,
-    "med_pb": 2.35,
-    "total_mv": 412890121.2,
-    "avg_mv": 2949215.15,
-    "total_amount": 51578128.28,
-    "composite_score": 30.4,
+    "trade_date": "2026-12-15",
+    "n_stocks": 141,
+    "n_with_data": 141,
+    "avg_pct_change": 0.43,
+    "vs_market_pct": 0.75,
+    "up_count": 82,
+    "down_count": 56,
+    "up_ratio": 58.2,
+    "med_pe": 23.11,
+    "med_pb": 2.4,
+    "total_mv": 416554221.69,
+    "avg_mv": 2954285.26,
+    "total_amount": 43413447.91,
+    "composite_score": 24.0,
     "heat_label": "cold",
     "score_valuation": 8.4,
-    "score_turnover": 4.2,
-    "score_up_ratio": 78.6,
+    "score_turnover": 0.8,
+    "score_up_ratio": 62.8,
     "top_gainers": [
-      {
-        "stock_code": "sz300963",
-        "stock_name": "",
-        "pct_change": 5.46
-      },
-      {
-        "stock_code": "sz000688",
-        "stock_name": "",
-        "pct_change": 4.8
-      },
       {
         "stock_code": "sh605208",
         "stock_name": "",
-        "pct_change": 4.66
+        "pct_change": 8.56
+      },
+      {
+        "stock_code": "sz300224",
+        "stock_name": "",
+        "pct_change": 6.94
+      },
+      {
+        "stock_code": "sh600259",
+        "stock_name": "",
+        "pct_change": 6.46
       }
     ],
     "top_losers": [
       {
+        "stock_code": "sz300963",
+        "stock_name": "",
+        "pct_change": -7.16
+      },
+      {
+        "stock_code": "sz002501",
+        "stock_name": "",
+        "pct_change": -4.3
+      },
+      {
         "stock_code": "sz002578",
         "stock_name": "",
-        "pct_change": -2.74
-      },
-      {
-        "stock_code": "sz001257",
-        "stock_name": "",
-        "pct_change": -1.66
-      },
-      {
-        "stock_code": "sz000657",
-        "stock_name": "",
-        "pct_change": -1.14
+        "pct_change": -3.69
       }
     ],
-    "index_close": null,
-    "index_pct_change": null,
-    "index_pe": null,
-    "index_pe_ttm": null,
-    "index_pb": null,
-    "index_div_yield": null,
+    "index_close": 6100.17,
+    "index_pct_change": -0.12,
+    "index_pe": 18.32,
+    "index_pe_ttm": 11.95,
+    "index_pb": 2.37,
+    "index_div_yield": 1.81,
     "rank": 9
+  },
+  {
+    "sw_code": "801180",
+    "sw_name": "房地产",
+    "sw_level": "l1",
+    "trade_date": "2026-12-15",
+    "n_stocks": 95,
+    "n_with_data": 95,
+    "avg_pct_change": -1.06,
+    "vs_market_pct": -0.74,
+    "up_count": 18,
+    "down_count": 72,
+    "up_ratio": 18.9,
+    "med_pe": 31.43,
+    "med_pb": 1.02,
+    "total_mv": 84670396.93,
+    "avg_mv": 891267.34,
+    "total_amount": 9783922.99,
+    "composite_score": 17.2,
+    "heat_label": "cold",
+    "score_valuation": 17.6,
+    "score_turnover": 7.1,
+    "score_up_ratio": 26.8,
+    "top_gainers": [
+      {
+        "stock_code": "sz002133",
+        "stock_name": "",
+        "pct_change": 10.04
+      },
+      {
+        "stock_code": "sh600658",
+        "stock_name": "",
+        "pct_change": 10.03
+      },
+      {
+        "stock_code": "sh600376",
+        "stock_name": "",
+        "pct_change": 9.92
+      }
+    ],
+    "top_losers": [
+      {
+        "stock_code": "sz000656",
+        "stock_name": "",
+        "pct_change": -10.26
+      },
+      {
+        "stock_code": "sz002146",
+        "stock_name": "",
+        "pct_change": -10.11
+      },
+      {
+        "stock_code": "sz000838",
+        "stock_name": "",
+        "pct_change": -10.0
+      }
+    ],
+    "index_close": 1642.11,
+    "index_pct_change": -0.97,
+    "index_pe": 8.28,
+    "index_pe_ttm": 6.77,
+    "index_pb": 0.75,
+    "index_div_yield": 2.18,
+    "rank": 10
   },
   {
     "sw_code": "801790",
     "sw_name": "非银金融",
     "sw_level": "l1",
-    "trade_date": "2026-12-14",
-    "n_stocks": 77,
-    "n_with_data": 77,
-    "avg_pct_change": 0.36,
-    "vs_market_pct": -0.39,
-    "up_count": 54,
-    "down_count": 16,
-    "up_ratio": 70.1,
-    "med_pe": 14.22,
-    "med_pb": 1.02,
-    "total_mv": 640527966.59,
-    "avg_mv": 8318545.02,
-    "total_amount": 22372219.96,
-    "composite_score": 29.3,
+    "trade_date": "2026-12-15",
+    "n_stocks": 78,
+    "n_with_data": 78,
+    "avg_pct_change": -0.59,
+    "vs_market_pct": -0.27,
+    "up_count": 18,
+    "down_count": 50,
+    "up_ratio": 23.1,
+    "med_pe": 14.19,
+    "med_pb": 1.01,
+    "total_mv": 632680826.87,
+    "avg_mv": 8111292.65,
+    "total_amount": 23282445.43,
+    "composite_score": 15.8,
     "heat_label": "cold",
-    "score_valuation": 5.9,
-    "score_turnover": 10.1,
-    "score_up_ratio": 71.8,
+    "score_valuation": 7.1,
+    "score_turnover": 2.1,
+    "score_up_ratio": 38.1,
     "top_gainers": [
       {
-        "stock_code": "sz000415",
+        "stock_code": "sh600053",
         "stock_name": "",
-        "pct_change": 5.72
+        "pct_change": 3.59
+      },
+      {
+        "stock_code": "sh600901",
+        "stock_name": "",
+        "pct_change": 1.13
+      },
+      {
+        "stock_code": "sh600369",
+        "stock_name": "",
+        "pct_change": 0.53
+      }
+    ],
+    "top_losers": [
+      {
+        "stock_code": "sh600120",
+        "stock_name": "",
+        "pct_change": -5.53
+      },
+      {
+        "stock_code": "sh601601",
+        "stock_name": "",
+        "pct_change": -5.24
       },
       {
         "stock_code": "sh600830",
         "stock_name": "",
-        "pct_change": 2.62
-      },
-      {
-        "stock_code": "sh603300",
-        "stock_name": "",
-        "pct_change": 2.11
+        "pct_change": -4.06
       }
     ],
-    "top_losers": [
-      {
-        "stock_code": "sh600053",
-        "stock_name": "",
-        "pct_change": -5.03
-      },
-      {
-        "stock_code": "sh600120",
-        "stock_name": "",
-        "pct_change": -3.09
-      },
-      {
-        "stock_code": "sz002647",
-        "stock_name": "",
-        "pct_change": -1.63
-      }
-    ],
-    "index_close": null,
-    "index_pct_change": null,
-    "index_pe": null,
-    "index_pe_ttm": null,
-    "index_pb": null,
-    "index_div_yield": null,
-    "rank": 10
-  },
-  {
-    "sw_code": "801194",
-    "sw_name": "保险",
-    "sw_level": "l2",
-    "trade_date": "2026-12-14",
-    "n_stocks": 5,
-    "n_with_data": 5,
-    "avg_pct_change": 0.14,
-    "vs_market_pct": -0.61,
-    "up_count": 1,
-    "down_count": 3,
-    "up_ratio": 20.0,
-    "med_pe": null,
-    "med_pb": null,
-    "total_mv": 279402197.1,
-    "avg_mv": 55880439.42,
-    "total_amount": 3811790.67,
-    "composite_score": 25.4,
-    "heat_label": "cold",
-    "score_valuation": null,
-    "score_turnover": 0.0,
-    "score_up_ratio": 50.8,
-    "top_gainers": [
-      {
-        "stock_code": "sh601336",
-        "stock_name": "",
-        "pct_change": 1.37
-      },
-      {
-        "stock_code": "sh601319",
-        "stock_name": "",
-        "pct_change": 0.0
-      },
-      {
-        "stock_code": "sh601601",
-        "stock_name": "",
-        "pct_change": -0.09
-      }
-    ],
-    "top_losers": [
-      {
-        "stock_code": "sh601318",
-        "stock_name": "",
-        "pct_change": -0.33
-      },
-      {
-        "stock_code": "sh601628",
-        "stock_name": "",
-        "pct_change": -0.25
-      },
-      {
-        "stock_code": "sh601601",
-        "stock_name": "",
-        "pct_change": -0.09
-      }
-    ],
-    "index_close": null,
-    "index_pct_change": null,
-    "index_pe": null,
-    "index_pe_ttm": null,
-    "index_pb": null,
-    "index_div_yield": null,
+    "index_close": 1604.15,
+    "index_pct_change": -1.22,
+    "index_pe": 9.3,
+    "index_pe_ttm": 10.99,
+    "index_pb": 1.1,
+    "index_div_yield": 2.59,
     "rank": 11
   },
   {
-    "sw_code": "801080",
-    "sw_name": "电子",
+    "sw_code": "801150",
+    "sw_name": "医药生物",
     "sw_level": "l1",
-    "trade_date": "2026-12-14",
-    "n_stocks": 492,
-    "n_with_data": 492,
-    "avg_pct_change": -0.13,
-    "vs_market_pct": -0.88,
-    "up_count": 227,
-    "down_count": 254,
-    "up_ratio": 46.1,
-    "med_pe": 51.64,
-    "med_pb": 3.56,
-    "total_mv": 1798017073.87,
-    "avg_mv": 3654506.25,
-    "total_amount": 308095051.22,
-    "composite_score": 19.8,
+    "trade_date": "2026-12-15",
+    "n_stocks": 480,
+    "n_with_data": 480,
+    "avg_pct_change": -0.68,
+    "vs_market_pct": -0.36,
+    "up_count": 129,
+    "down_count": 338,
+    "up_ratio": 26.9,
+    "med_pe": 35.16,
+    "med_pb": 2.15,
+    "total_mv": 631835427.1,
+    "avg_mv": 1316323.81,
+    "total_amount": 63064618.06,
+    "composite_score": 13.4,
     "heat_label": "cold",
-    "score_valuation": 3.4,
-    "score_turnover": 3.8,
-    "score_up_ratio": 52.1,
+    "score_valuation": 2.9,
+    "score_turnover": 0.4,
+    "score_up_ratio": 36.8,
     "top_gainers": [
       {
-        "stock_code": "sz002992",
+        "stock_code": "sz301234",
         "stock_name": "",
-        "pct_change": 10.01
+        "pct_change": 10.33
       },
       {
-        "stock_code": "sz001232",
+        "stock_code": "sh688765",
         "stock_name": "",
-        "pct_change": 10.0
+        "pct_change": 5.41
       },
       {
-        "stock_code": "sh603595",
+        "stock_code": "sz301122",
         "stock_name": "",
-        "pct_change": 10.0
+        "pct_change": 4.05
       }
     ],
     "top_losers": [
       {
-        "stock_code": "sz002855",
+        "stock_code": "sz300363",
         "stock_name": "",
-        "pct_change": -9.99
+        "pct_change": -15.59
       },
       {
-        "stock_code": "sz300686",
+        "stock_code": "sz300430",
         "stock_name": "",
-        "pct_change": -9.04
+        "pct_change": -12.23
       },
       {
-        "stock_code": "sh688709",
+        "stock_code": "sz002900",
         "stock_name": "",
-        "pct_change": -7.24
+        "pct_change": -7.53
       }
     ],
-    "index_close": null,
-    "index_pct_change": null,
-    "index_pe": null,
-    "index_pe_ttm": null,
-    "index_pb": null,
-    "index_div_yield": null,
+    "index_close": 7265.9,
+    "index_pct_change": -0.58,
+    "index_pe": 28.76,
+    "index_pe_ttm": 26.09,
+    "index_pb": 2.61,
+    "index_div_yield": 1.78,
     "rank": 12
   },
   {
     "sw_code": "__market__",
     "sw_name": "全市场",
-    "trade_date": "2026-12-14",
+    "trade_date": "2026-12-15",
     "n_stocks": 5578,
     "n_with_data": 5578,
-    "avg_pct_change": 0.75,
+    "avg_pct_change": -0.32,
     "vs_market_pct": 0,
-    "up_count": 3743,
-    "down_count": 1835,
-    "up_ratio": 67.1,
+    "up_count": 2146,
+    "down_count": 3432,
+    "up_ratio": 38.5,
     "med_pe": null,
     "med_pb": null,
     "total_mv": null,
