@@ -1,6 +1,6 @@
 {
-  "trade_date": "2026-12-16",
-  "composite_score": 33.2,
+  "trade_date": "2026-12-17",
+  "composite_score": 31.8,
   "level": "green",
   "regime": {
     "label": "冰点",
@@ -9,39 +9,39 @@
   },
   "dimensions": {
     "valuation": {
-      "score": 44.2,
+      "score": 43.6,
       "label": "估值"
     },
     "fund": {
-      "score": 24.1,
+      "score": 24.6,
       "label": "资金"
     },
     "sentiment": {
-      "score": 47.1,
+      "score": 43.8,
       "label": "情绪"
     },
     "structure": {
-      "score": 12.0,
+      "score": 9.7,
       "label": "结构"
     }
   },
   "indicators_v2": {
-    "pe": 21.0858,
-    "buffett": 0.8212054918202653,
-    "margin_ratio_v2": 0.02531005411689713,
-    "yield_spread": 0.43199999999999994,
+    "pe": 20.9824,
+    "buffett": 0.8204365252297559,
+    "margin_ratio_v2": 0.025315982512194857,
+    "yield_spread": 0.4357,
     "m1_m2_spread": -2.6999999999999993,
-    "southbound": 65.0703,
+    "southbound": 22.353099999999998,
     "margin_buy_ratio": 0.09343830160993351,
-    "seal_rate": 0.523077,
-    "turnover_m2": 0.003929145143525577,
-    "turnover": 1.600439321606674,
-    "futures_discount": -0.022177,
-    "amplitude": 0.011969606090807852,
-    "realized_vol": 0.18344914155346081,
-    "new_high": 0.009864,
-    "ma_alignment": 0.068611,
-    "breadth": 0.383621
+    "seal_rate": 0.581395,
+    "turnover_m2": 0.003788875276881949,
+    "turnover": 1.544350274063914,
+    "futures_discount": -0.021576,
+    "amplitude": 0.0068637056125852875,
+    "realized_vol": 0.18347051992076766,
+    "new_high": 0.008607,
+    "ma_alignment": 0.069285,
+    "breadth": 1.042447
   },
   "qvix_display": null,
   "qvix_components": {
@@ -53,14 +53,14 @@
   "engine_version": "v3.0",
   "engine_mode": "single9",
   "version": "v2",
-  "updated_at": "2026-12-16 00:00:00",
+  "updated_at": "2026-12-17 00:00:00",
   "indicator_count": 16,
-  "composite_score_smoothed": 30.9,
+  "composite_score_smoothed": 32.3,
   "level_smoothed": "green",
-  "display_up_down_ratio": 0.3836,
-  "display_limit_up_ratio": 0.0084,
-  "display_limit_ratio": 1.2703,
-  "display_below_net_rate": 0.1042,
+  "display_up_down_ratio": 1.0424,
+  "display_limit_up_ratio": 0.0126,
+  "display_limit_ratio": 3.0435,
+  "display_below_net_rate": 0.1057,
   "display_new_accounts": 99.59,
   "display_new_accounts_month": "2023-08",
   "display_etf_shares": 2493.77
