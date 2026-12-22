@@ -3,917 +3,917 @@
     "sector_code": "A04渔业",
     "sector_name": "渔业",
     "n_stocks": 6,
-    "composite_score": 75.3,
-    "heat_label": "hot",
-    "dim_valuation": 67.3,
-    "dim_sentiment": 85.9,
+    "composite_score": 65.8,
+    "heat_label": "warm",
+    "dim_valuation": 65.5,
+    "dim_sentiment": 66.1,
     "dim_technical": null,
-    "avg_pct_change": -0.24,
-    "up_ratio": 83.3,
+    "avg_pct_change": -0.58,
+    "up_ratio": 16.7,
     "leader": {
-      "code": "sh600097",
-      "pct": 2.19
+      "code": "sz002086",
+      "pct": 9.01
     },
     "rank": 1
-  },
-  {
-    "sector_code": "M73研究和试验发展",
-    "sector_name": "研究和试验",
-    "n_stocks": 31,
-    "composite_score": 59.4,
-    "heat_label": "warm",
-    "dim_valuation": 65.4,
-    "dim_sentiment": 86.5,
-    "dim_technical": 24.2,
-    "avg_pct_change": 8.24,
-    "up_ratio": 100.0,
-    "leader": {
-      "code": "sh688131",
-      "pct": 20.0
-    },
-    "rank": 2
   },
   {
     "sector_code": "C14食品制造业",
     "sector_name": "食品制造",
     "n_stocks": 72,
-    "composite_score": 51.7,
+    "composite_score": 57.6,
     "heat_label": "warm",
-    "dim_valuation": 72.8,
-    "dim_sentiment": 60.4,
+    "dim_valuation": 77.5,
+    "dim_sentiment": 73.6,
     "dim_technical": 15.0,
-    "avg_pct_change": 0.59,
-    "up_ratio": 70.8,
+    "avg_pct_change": 0.81,
+    "up_ratio": 55.6,
     "leader": {
-      "code": "sz300829",
-      "pct": 4.83
+      "code": "sh600530",
+      "pct": 10.0
     },
-    "rank": 3
-  },
-  {
-    "sector_code": "R86新闻和出版业",
-    "sector_name": "R86新闻和出版业",
-    "n_stocks": 29,
-    "composite_score": 50.7,
-    "heat_label": "warm",
-    "dim_valuation": 58.6,
-    "dim_sentiment": 73.7,
-    "dim_technical": 17.2,
-    "avg_pct_change": 2.82,
-    "up_ratio": 86.2,
-    "leader": {
-      "code": "sh605577",
-      "pct": 9.99
-    },
-    "rank": 4
-  },
-  {
-    "sector_code": "A03畜牧业",
-    "sector_name": "畜牧业",
-    "n_stocks": 18,
-    "composite_score": 50.6,
-    "heat_label": "warm",
-    "dim_valuation": 70.0,
-    "dim_sentiment": 53.2,
-    "dim_technical": 22.2,
-    "avg_pct_change": 0.07,
-    "up_ratio": 61.1,
-    "leader": {
-      "code": "sh603717",
-      "pct": 3.42
-    },
-    "rank": 5
-  },
-  {
-    "sector_code": "C18纺织服装、服饰业",
-    "sector_name": "纺织服装",
-    "n_stocks": 41,
-    "composite_score": 48.3,
-    "heat_label": "warm",
-    "dim_valuation": 77.0,
-    "dim_sentiment": 46.0,
-    "dim_technical": 12.2,
-    "avg_pct_change": 1.15,
-    "up_ratio": 80.5,
-    "leader": {
-      "code": "sz002634",
-      "pct": 6.98
-    },
-    "rank": 6
+    "rank": 2
   },
   {
     "sector_code": "J66货币金融服务",
     "sector_name": "货币金融服务",
     "n_stocks": 45,
-    "composite_score": 46.6,
+    "composite_score": 56.2,
     "heat_label": "warm",
-    "dim_valuation": 70.0,
-    "dim_sentiment": 28.6,
-    "dim_technical": 33.3,
-    "avg_pct_change": -0.61,
-    "up_ratio": 20.0,
+    "dim_valuation": 69.1,
+    "dim_sentiment": 58.6,
+    "dim_technical": 36.7,
+    "avg_pct_change": 1.03,
+    "up_ratio": 86.7,
     "leader": {
-      "code": "sh600318",
-      "pct": 1.74
+      "code": "sh601998",
+      "pct": 3.28
     },
-    "rank": 7
-  },
-  {
-    "sector_code": "N78公共设施管理业",
-    "sector_name": "N78公共设施管理业",
-    "n_stocks": 24,
-    "composite_score": 46.3,
-    "heat_label": "warm",
-    "dim_valuation": 47.5,
-    "dim_sentiment": 84.8,
-    "dim_technical": 6.2,
-    "avg_pct_change": 1.16,
-    "up_ratio": 83.3,
-    "leader": {
-      "code": "sz000888",
-      "pct": 10.03
-    },
-    "rank": 8
+    "rank": 3
   },
   {
     "sector_code": "C15酒、饮料和精制茶制造业",
     "sector_name": "酒类饮料",
     "n_stocks": 47,
-    "composite_score": 45.6,
+    "composite_score": 51.9,
     "heat_label": "warm",
-    "dim_valuation": 62.7,
-    "dim_sentiment": 53.4,
+    "dim_valuation": 67.9,
+    "dim_sentiment": 67.7,
     "dim_technical": 14.9,
-    "avg_pct_change": 0.56,
-    "up_ratio": 59.6,
+    "avg_pct_change": 0.52,
+    "up_ratio": 55.3,
     "leader": {
-      "code": "sh601579",
-      "pct": 4.97
+      "code": "sz000995",
+      "pct": 7.48
     },
-    "rank": 9
-  },
-  {
-    "sector_code": "C24文教、工美、体育和娱乐用品制造业",
-    "sector_name": "C24文教、工美、体育和娱乐用品制造业",
-    "n_stocks": 23,
-    "composite_score": 43.7,
-    "heat_label": "warm",
-    "dim_valuation": 42.4,
-    "dim_sentiment": 84.8,
-    "dim_technical": 4.3,
-    "avg_pct_change": 2.0,
-    "up_ratio": 87.0,
-    "leader": {
-      "code": "sz002292",
-      "pct": 5.49
-    },
-    "rank": 10
-  },
-  {
-    "sector_code": "R87广播、电视、电影和录音制作业",
-    "sector_name": "文化艺术",
-    "n_stocks": 20,
-    "composite_score": 43.3,
-    "heat_label": "warm",
-    "dim_valuation": 31.2,
-    "dim_sentiment": 85.2,
-    "dim_technical": 17.5,
-    "avg_pct_change": 5.29,
-    "up_ratio": 100.0,
-    "leader": {
-      "code": "sz300027",
-      "pct": 19.78
-    },
-    "rank": 11
-  },
-  {
-    "sector_code": "A01农业",
-    "sector_name": "农业",
-    "n_stocks": 8,
-    "composite_score": 42.3,
-    "heat_label": "warm",
-    "dim_valuation": 40.9,
-    "dim_sentiment": 44.1,
-    "dim_technical": null,
-    "avg_pct_change": 1.2,
-    "up_ratio": 87.5,
-    "leader": {
-      "code": "sz300970",
-      "pct": 2.91
-    },
-    "rank": 12
-  },
-  {
-    "sector_code": "C21家具制造业",
-    "sector_name": "家具制造",
-    "n_stocks": 25,
-    "composite_score": 41.7,
-    "heat_label": "warm",
-    "dim_valuation": 63.7,
-    "dim_sentiment": 46.2,
-    "dim_technical": 8.0,
-    "avg_pct_change": 1.65,
-    "up_ratio": 80.0,
-    "leader": {
-      "code": "sh603898",
-      "pct": 4.82
-    },
-    "rank": 13
-  },
-  {
-    "sector_code": "G54道路运输业",
-    "sector_name": "G54道路运输业",
-    "n_stocks": 32,
-    "composite_score": 41.6,
-    "heat_label": "warm",
-    "dim_valuation": 40.5,
-    "dim_sentiment": 75.2,
-    "dim_technical": 9.4,
-    "avg_pct_change": 1.14,
-    "up_ratio": 50.0,
-    "leader": {
-      "code": "sh600611",
-      "pct": 10.0
-    },
-    "rank": 14
-  },
-  {
-    "sector_code": "G59装卸搬运和仓储业",
-    "sector_name": "G59装卸搬运和仓储业",
-    "n_stocks": 7,
-    "composite_score": 40.6,
-    "heat_label": "warm",
-    "dim_valuation": 32.9,
-    "dim_sentiment": 50.8,
-    "dim_technical": null,
-    "avg_pct_change": 1.58,
-    "up_ratio": 100.0,
-    "leader": {
-      "code": "sz002930",
-      "pct": 2.34
-    },
-    "rank": 15
-  },
-  {
-    "sector_code": "S91综合",
-    "sector_name": "S91综合",
-    "n_stocks": 7,
-    "composite_score": 40.6,
-    "heat_label": "warm",
-    "dim_valuation": 20.0,
-    "dim_sentiment": 68.1,
-    "dim_technical": null,
-    "avg_pct_change": 3.09,
-    "up_ratio": 100.0,
-    "leader": {
-      "code": "sh600620",
-      "pct": 9.12
-    },
-    "rank": 16
+    "rank": 4
   },
   {
     "sector_code": "J68保险业",
     "sector_name": "保险业",
     "n_stocks": 6,
-    "composite_score": 39.8,
-    "heat_label": "cold",
-    "dim_valuation": 45.1,
-    "dim_sentiment": 32.8,
+    "composite_score": 45.5,
+    "heat_label": "warm",
+    "dim_valuation": 47.3,
+    "dim_sentiment": 43.1,
     "dim_technical": null,
-    "avg_pct_change": 0.25,
-    "up_ratio": 50.0,
+    "avg_pct_change": 0.34,
+    "up_ratio": 83.3,
     "leader": {
-      "code": "sz002423",
-      "pct": 1.23
+      "code": "sh601318",
+      "pct": 0.84
     },
-    "rank": 17
+    "rank": 5
+  },
+  {
+    "sector_code": "M73研究和试验发展",
+    "sector_name": "研究和试验",
+    "n_stocks": 31,
+    "composite_score": 45.4,
+    "heat_label": "warm",
+    "dim_valuation": 62.0,
+    "dim_sentiment": 47.8,
+    "dim_technical": 21.0,
+    "avg_pct_change": -1.12,
+    "up_ratio": 16.1,
+    "leader": {
+      "code": "sz301096",
+      "pct": 6.98
+    },
+    "rank": 6
+  },
+  {
+    "sector_code": "A03畜牧业",
+    "sector_name": "畜牧业",
+    "n_stocks": 18,
+    "composite_score": 43.9,
+    "heat_label": "warm",
+    "dim_valuation": 71.6,
+    "dim_sentiment": 28.7,
+    "dim_technical": 22.2,
+    "avg_pct_change": -0.71,
+    "up_ratio": 16.7,
+    "leader": {
+      "code": "sz300313",
+      "pct": 3.08
+    },
+    "rank": 7
   },
   {
     "sector_code": "A05农、林、牧、渔专业及辅助性活动",
     "sector_name": "农林牧渔辅助",
     "n_stocks": 7,
-    "composite_score": 38.3,
-    "heat_label": "cold",
-    "dim_valuation": 19.6,
-    "dim_sentiment": 63.3,
+    "composite_score": 43.7,
+    "heat_label": "warm",
+    "dim_valuation": 22.7,
+    "dim_sentiment": 71.7,
     "dim_technical": null,
-    "avg_pct_change": 0.95,
+    "avg_pct_change": 1.04,
     "up_ratio": 85.7,
     "leader": {
-      "code": "sz002041",
-      "pct": 1.74
+      "code": "sz300189",
+      "pct": 3.48
     },
-    "rank": 18
-  },
-  {
-    "sector_code": "I63电信、广播电视和卫星传输服务",
-    "sector_name": "电信广播电视",
-    "n_stocks": 21,
-    "composite_score": 38.3,
-    "heat_label": "cold",
-    "dim_valuation": 38.2,
-    "dim_sentiment": 67.1,
-    "dim_technical": 9.5,
-    "avg_pct_change": 3.93,
-    "up_ratio": 95.2,
-    "leader": {
-      "code": "sz002238",
-      "pct": 10.0
-    },
-    "rank": 19
-  },
-  {
-    "sector_code": "E50建筑装饰、装修和其他建筑业",
-    "sector_name": "E50建筑装饰、装修和其他建筑业",
-    "n_stocks": 25,
-    "composite_score": 37.9,
-    "heat_label": "cold",
-    "dim_valuation": 30.4,
-    "dim_sentiment": 81.9,
-    "dim_technical": 4.0,
-    "avg_pct_change": 2.58,
-    "up_ratio": 76.0,
-    "leader": {
-      "code": "sz002482",
-      "pct": 10.23
-    },
-    "rank": 20
-  },
-  {
-    "sector_code": "I65软件和信息技术服务业",
-    "sector_name": "软件信息技术",
-    "n_stocks": 333,
-    "composite_score": 37.8,
-    "heat_label": "cold",
-    "dim_valuation": 16.0,
-    "dim_sentiment": 94.7,
-    "dim_technical": 10.0,
-    "avg_pct_change": 5.11,
-    "up_ratio": 95.2,
-    "leader": {
-      "code": "sz300465",
-      "pct": 20.04
-    },
-    "rank": 21
-  },
-  {
-    "sector_code": "C19皮革、毛皮、羽毛及其制品和制鞋业",
-    "sector_name": "皮革制品",
-    "n_stocks": 13,
-    "composite_score": 37.1,
-    "heat_label": "cold",
-    "dim_valuation": 29.5,
-    "dim_sentiment": 68.8,
-    "dim_technical": 15.4,
-    "avg_pct_change": 2.82,
-    "up_ratio": 100.0,
-    "leader": {
-      "code": "sh603608",
-      "pct": 9.68
-    },
-    "rank": 22
-  },
-  {
-    "sector_code": "Q84卫生",
-    "sector_name": "Q84卫生",
-    "n_stocks": 19,
-    "composite_score": 36.2,
-    "heat_label": "cold",
-    "dim_valuation": 17.3,
-    "dim_sentiment": 84.4,
-    "dim_technical": 13.2,
-    "avg_pct_change": 2.81,
-    "up_ratio": 94.7,
-    "leader": {
-      "code": "sz300244",
-      "pct": 10.41
-    },
-    "rank": 23
-  },
-  {
-    "sector_code": "C31黑色金属冶炼和压延加工业",
-    "sector_name": "黑色金属冶炼",
-    "n_stocks": 31,
-    "composite_score": 35.9,
-    "heat_label": "cold",
-    "dim_valuation": 56.5,
-    "dim_sentiment": 39.5,
-    "dim_technical": 4.8,
-    "avg_pct_change": 0.81,
-    "up_ratio": 61.3,
-    "leader": {
-      "code": "sh600581",
-      "pct": 5.67
-    },
-    "rank": 24
-  },
-  {
-    "sector_code": "P83教育",
-    "sector_name": "P83教育",
-    "n_stocks": 13,
-    "composite_score": 35.6,
-    "heat_label": "cold",
-    "dim_valuation": 19.2,
-    "dim_sentiment": 81.5,
-    "dim_technical": 11.5,
-    "avg_pct_change": 1.24,
-    "up_ratio": 84.6,
-    "leader": {
-      "code": "sz003032",
-      "pct": 6.21
-    },
-    "rank": 25
+    "rank": 8
   },
   {
     "sector_code": "G53铁路运输业",
     "sector_name": "G53铁路运输业",
     "n_stocks": 7,
-    "composite_score": 34.5,
-    "heat_label": "cold",
-    "dim_valuation": 42.8,
-    "dim_sentiment": 23.5,
+    "composite_score": 41.8,
+    "heat_label": "warm",
+    "dim_valuation": 51.1,
+    "dim_sentiment": 29.3,
     "dim_technical": null,
-    "avg_pct_change": 0.01,
-    "up_ratio": 28.6,
+    "avg_pct_change": 0.13,
+    "up_ratio": 42.9,
     "leader": {
-      "code": "sz000557",
-      "pct": 1.61
+      "code": "sh601333",
+      "pct": 1.9
     },
-    "rank": 26
+    "rank": 9
   },
   {
-    "sector_code": "M74专业技术服务业",
-    "sector_name": "M74专业技术服务业",
-    "n_stocks": 76,
-    "composite_score": 33.9,
-    "heat_label": "cold",
-    "dim_valuation": 17.1,
-    "dim_sentiment": 83.1,
-    "dim_technical": 7.0,
-    "avg_pct_change": 3.06,
-    "up_ratio": 92.1,
+    "sector_code": "G54道路运输业",
+    "sector_name": "G54道路运输业",
+    "n_stocks": 32,
+    "composite_score": 41.4,
+    "heat_label": "warm",
+    "dim_valuation": 44.1,
+    "dim_sentiment": 69.9,
+    "dim_technical": 9.4,
+    "avg_pct_change": -0.35,
+    "up_ratio": 40.6,
     "leader": {
-      "code": "sz301306",
-      "pct": 13.86
+      "code": "sh603069",
+      "pct": 10.04
     },
-    "rank": 27
+    "rank": 10
   },
   {
-    "sector_code": "I64互联网和相关服务",
-    "sector_name": "互联网相关",
-    "n_stocks": 60,
-    "composite_score": 33.8,
+    "sector_code": "R86新闻和出版业",
+    "sector_name": "R86新闻和出版业",
+    "n_stocks": 29,
+    "composite_score": 36.6,
     "heat_label": "cold",
-    "dim_valuation": 16.2,
-    "dim_sentiment": 84.0,
-    "dim_technical": 7.0,
-    "avg_pct_change": 4.45,
-    "up_ratio": 96.7,
+    "dim_valuation": 56.3,
+    "dim_sentiment": 31.5,
+    "dim_technical": 15.5,
+    "avg_pct_change": -2.29,
+    "up_ratio": 6.9,
     "leader": {
-      "code": "sz300921",
-      "pct": 20.03
+      "code": "sz301231",
+      "pct": 1.39
     },
-    "rank": 28
+    "rank": 11
   },
   {
-    "sector_code": "C40仪器仪表制造业",
-    "sector_name": "C40仪器仪表制造业",
-    "n_stocks": 83,
-    "composite_score": 32.0,
+    "sector_code": "N78公共设施管理业",
+    "sector_name": "N78公共设施管理业",
+    "n_stocks": 24,
+    "composite_score": 32.1,
     "heat_label": "cold",
-    "dim_valuation": 25.1,
-    "dim_sentiment": 65.2,
-    "dim_technical": 8.0,
-    "avg_pct_change": 2.8,
-    "up_ratio": 94.0,
+    "dim_valuation": 39.3,
+    "dim_sentiment": 48.5,
+    "dim_technical": 6.2,
+    "avg_pct_change": -1.89,
+    "up_ratio": 8.3,
     "leader": {
-      "code": "sz300553",
-      "pct": 9.72
+      "code": "sz000888",
+      "pct": 4.86
     },
-    "rank": 29
-  },
-  {
-    "sector_code": "C13农副食品加工业",
-    "sector_name": "农副食品加工",
-    "n_stocks": 63,
-    "composite_score": 31.3,
-    "heat_label": "cold",
-    "dim_valuation": 23.6,
-    "dim_sentiment": 60.8,
-    "dim_technical": 12.0,
-    "avg_pct_change": 1.05,
-    "up_ratio": 79.4,
-    "leader": {
-      "code": "sz000639",
-      "pct": 10.37
-    },
-    "rank": 30
-  },
-  {
-    "sector_code": "C41其他制造业",
-    "sector_name": "C41其他制造业",
-    "n_stocks": 15,
-    "composite_score": 31.2,
-    "heat_label": "cold",
-    "dim_valuation": 18.8,
-    "dim_sentiment": 72.2,
-    "dim_technical": 6.7,
-    "avg_pct_change": 2.65,
-    "up_ratio": 80.0,
-    "leader": {
-      "code": "sh688708",
-      "pct": 10.64
-    },
-    "rank": 31
+    "rank": 12
   },
   {
     "sector_code": "G55水上运输业",
     "sector_name": "G55水上运输业",
     "n_stocks": 35,
-    "composite_score": 30.4,
+    "composite_score": 30.8,
     "heat_label": "cold",
-    "dim_valuation": 34.4,
-    "dim_sentiment": 34.1,
-    "dim_technical": 21.4,
-    "avg_pct_change": 0.19,
+    "dim_valuation": 35.9,
+    "dim_sentiment": 30.6,
+    "dim_technical": 24.3,
+    "avg_pct_change": 0.43,
     "up_ratio": 51.4,
     "leader": {
-      "code": "sh603117",
-      "pct": 3.33
+      "code": "sz002320",
+      "pct": 6.23
     },
-    "rank": 32
+    "rank": 13
   },
   {
-    "sector_code": "C36汽车制造业",
-    "sector_name": "汽车制造",
-    "n_stocks": 197,
-    "composite_score": 29.7,
+    "sector_code": "C13农副食品加工业",
+    "sector_name": "农副食品加工",
+    "n_stocks": 63,
+    "composite_score": 30.2,
     "heat_label": "cold",
-    "dim_valuation": 15.6,
-    "dim_sentiment": 71.3,
-    "dim_technical": 7.0,
-    "avg_pct_change": 3.06,
-    "up_ratio": 97.0,
+    "dim_valuation": 23.9,
+    "dim_sentiment": 55.8,
+    "dim_technical": 13.0,
+    "avg_pct_change": -0.22,
+    "up_ratio": 41.3,
     "leader": {
-      "code": "sz300473",
-      "pct": 20.0
+      "code": "sz002582",
+      "pct": 6.15
     },
-    "rank": 33
+    "rank": 14
   },
   {
-    "sector_code": "G58多式联运和运输代理业",
-    "sector_name": "道路运输",
-    "n_stocks": 12,
-    "composite_score": 29.5,
+    "sector_code": "C21家具制造业",
+    "sector_name": "家具制造",
+    "n_stocks": 25,
+    "composite_score": 29.2,
     "heat_label": "cold",
-    "dim_valuation": 3.6,
-    "dim_sentiment": 85.3,
-    "dim_technical": 8.3,
-    "avg_pct_change": 1.48,
-    "up_ratio": 83.3,
+    "dim_valuation": 56.9,
+    "dim_sentiment": 13.6,
+    "dim_technical": 8.0,
+    "avg_pct_change": -1.44,
+    "up_ratio": 20.0,
     "leader": {
-      "code": "sz300873",
-      "pct": 3.85
+      "code": "sh603600",
+      "pct": 1.15
     },
-    "rank": 34
-  },
-  {
-    "sector_code": "B08黑色金属矿采选业",
-    "sector_name": "黑色金属矿采选",
-    "n_stocks": 6,
-    "composite_score": 29.0,
-    "heat_label": "cold",
-    "dim_valuation": 21.1,
-    "dim_sentiment": 39.5,
-    "dim_technical": null,
-    "avg_pct_change": 0.44,
-    "up_ratio": 66.7,
-    "leader": {
-      "code": "sz001203",
-      "pct": 1.93
-    },
-    "rank": 35
-  },
-  {
-    "sector_code": "C34通用设备制造业",
-    "sector_name": "通用设备制造",
-    "n_stocks": 230,
-    "composite_score": 28.9,
-    "heat_label": "cold",
-    "dim_valuation": 22.2,
-    "dim_sentiment": 59.7,
-    "dim_technical": 7.0,
-    "avg_pct_change": 2.31,
-    "up_ratio": 88.7,
-    "leader": {
-      "code": "sh688577",
-      "pct": 16.89
-    },
-    "rank": 36
-  },
-  {
-    "sector_code": "C17纺织业",
-    "sector_name": "纺织业",
-    "n_stocks": 45,
-    "composite_score": 28.4,
-    "heat_label": "cold",
-    "dim_valuation": 12.9,
-    "dim_sentiment": 64.1,
-    "dim_technical": 13.3,
-    "avg_pct_change": 2.38,
-    "up_ratio": 91.1,
-    "leader": {
-      "code": "sz300918",
-      "pct": 13.34
-    },
-    "rank": 37
-  },
-  {
-    "sector_code": "C37铁路、船舶、航空航天和其他运输设备制造业",
-    "sector_name": "C37铁路、船舶、航空航天和其他运输设备制造业",
-    "n_stocks": 83,
-    "composite_score": 28.2,
-    "heat_label": "cold",
-    "dim_valuation": 18.8,
-    "dim_sentiment": 59.9,
-    "dim_technical": 9.0,
-    "avg_pct_change": 2.98,
-    "up_ratio": 89.2,
-    "leader": {
-      "code": "sz300775",
-      "pct": 13.02
-    },
-    "rank": 38
-  },
-  {
-    "sector_code": "D45燃气生产和供应业",
-    "sector_name": "燃气生产供应",
-    "n_stocks": 31,
-    "composite_score": 27.8,
-    "heat_label": "cold",
-    "dim_valuation": 23.4,
-    "dim_sentiment": 50.1,
-    "dim_technical": 11.3,
-    "avg_pct_change": 1.14,
-    "up_ratio": 54.8,
-    "leader": {
-      "code": "sh603080",
-      "pct": 10.0
-    },
-    "rank": 39
-  },
-  {
-    "sector_code": "G56航空运输业",
-    "sector_name": "航空运输",
-    "n_stocks": 14,
-    "composite_score": 27.7,
-    "heat_label": "cold",
-    "dim_valuation": 35.4,
-    "dim_sentiment": 38.1,
-    "dim_technical": 7.1,
-    "avg_pct_change": 0.26,
-    "up_ratio": 50.0,
-    "leader": {
-      "code": "sz000099",
-      "pct": 3.44
-    },
-    "rank": 40
-  },
-  {
-    "sector_code": "D44电力、热力生产和供应业",
-    "sector_name": "电力生产供应",
-    "n_stocks": 93,
-    "composite_score": 26.9,
-    "heat_label": "cold",
-    "dim_valuation": 23.4,
-    "dim_sentiment": 44.4,
-    "dim_technical": 14.0,
-    "avg_pct_change": 0.01,
-    "up_ratio": 50.5,
-    "leader": {
-      "code": "sz002015",
-      "pct": 5.02
-    },
-    "rank": 41
+    "rank": 15
   },
   {
     "sector_code": "B07石油和天然气开采业",
     "sector_name": "石油天然气开采",
     "n_stocks": 10,
-    "composite_score": 26.8,
+    "composite_score": 28.9,
     "heat_label": "cold",
-    "dim_valuation": 31.4,
-    "dim_sentiment": 27.3,
+    "dim_valuation": 33.6,
+    "dim_sentiment": 31.4,
     "dim_technical": 20.0,
-    "avg_pct_change": 0.43,
-    "up_ratio": 40.0,
+    "avg_pct_change": 0.49,
+    "up_ratio": 50.0,
     "leader": {
-      "code": "sz300483",
-      "pct": 2.41
+      "code": "sh600256",
+      "pct": 2.28
     },
-    "rank": 42
+    "rank": 16
   },
   {
-    "sector_code": "F52零售业",
-    "sector_name": "零售业",
-    "n_stocks": 92,
-    "composite_score": 26.7,
+    "sector_code": "C31黑色金属冶炼和压延加工业",
+    "sector_name": "黑色金属冶炼",
+    "n_stocks": 31,
+    "composite_score": 28.7,
     "heat_label": "cold",
-    "dim_valuation": 10.1,
-    "dim_sentiment": 64.4,
+    "dim_valuation": 54.0,
+    "dim_sentiment": 18.8,
+    "dim_technical": 4.8,
+    "avg_pct_change": -1.42,
+    "up_ratio": 19.4,
+    "leader": {
+      "code": "sh600295",
+      "pct": 1.63
+    },
+    "rank": 17
+  },
+  {
+    "sector_code": "C18纺织服装、服饰业",
+    "sector_name": "纺织服装",
+    "n_stocks": 41,
+    "composite_score": 28.0,
+    "heat_label": "cold",
+    "dim_valuation": 57.4,
+    "dim_sentiment": 5.7,
     "dim_technical": 11.0,
-    "avg_pct_change": 1.68,
-    "up_ratio": 87.0,
+    "avg_pct_change": -1.48,
+    "up_ratio": 9.8,
     "leader": {
-      "code": "sh603777",
-      "pct": 10.01
+      "code": "sh603196",
+      "pct": 10.0
     },
-    "rank": 43
+    "rank": 18
   },
   {
-    "sector_code": "L72商务服务业",
-    "sector_name": "商务服务",
-    "n_stocks": 74,
-    "composite_score": 26.3,
+    "sector_code": "C24文教、工美、体育和娱乐用品制造业",
+    "sector_name": "C24文教、工美、体育和娱乐用品制造业",
+    "n_stocks": 23,
+    "composite_score": 27.6,
     "heat_label": "cold",
-    "dim_valuation": 13.9,
-    "dim_sentiment": 62.2,
-    "dim_technical": 7.0,
-    "avg_pct_change": 3.01,
-    "up_ratio": 90.5,
+    "dim_valuation": 36.3,
+    "dim_sentiment": 39.2,
+    "dim_technical": 4.3,
+    "avg_pct_change": -1.83,
+    "up_ratio": 17.4,
     "leader": {
-      "code": "sz002131",
-      "pct": 10.13
+      "code": "sz002862",
+      "pct": 2.59
     },
-    "rank": 44
+    "rank": 19
   },
   {
-    "sector_code": "E49建筑安装业",
-    "sector_name": "建筑装饰",
-    "n_stocks": 5,
-    "composite_score": 26.2,
-    "heat_label": "cold",
-    "dim_valuation": 10.3,
-    "dim_sentiment": 47.3,
-    "dim_technical": null,
-    "avg_pct_change": 0.95,
-    "up_ratio": 40.0,
-    "leader": {
-      "code": "sz000032",
-      "pct": 7.04
-    },
-    "rank": 45
-  },
-  {
-    "sector_code": "C25石油、煤炭及其他燃料加工业",
-    "sector_name": "石油加工炼焦",
-    "n_stocks": 17,
-    "composite_score": 26.1,
-    "heat_label": "cold",
-    "dim_valuation": 27.6,
-    "dim_sentiment": 47.3,
-    "dim_technical": 2.9,
-    "avg_pct_change": 1.31,
-    "up_ratio": 82.4,
-    "leader": {
-      "code": "sh603822",
-      "pct": 5.01
-    },
-    "rank": 46
-  },
-  {
-    "sector_code": "C33金属制品业",
-    "sector_name": "金属制品",
-    "n_stocks": 97,
-    "composite_score": 25.6,
-    "heat_label": "cold",
-    "dim_valuation": 18.4,
-    "dim_sentiment": 56.8,
-    "dim_technical": 4.0,
-    "avg_pct_change": 2.44,
-    "up_ratio": 93.8,
-    "leader": {
-      "code": "sz300946",
-      "pct": 12.22
-    },
-    "rank": 47
-  },
-  {
-    "sector_code": "C38电气机械和器材制造业",
-    "sector_name": "电气机械器材",
-    "n_stocks": 332,
+    "sector_code": "G56航空运输业",
+    "sector_name": "航空运输",
+    "n_stocks": 14,
     "composite_score": 24.9,
     "heat_label": "cold",
-    "dim_valuation": 13.1,
-    "dim_sentiment": 58.7,
-    "dim_technical": 7.0,
-    "avg_pct_change": 2.1,
-    "up_ratio": 87.7,
+    "dim_valuation": 31.3,
+    "dim_sentiment": 34.3,
+    "dim_technical": 7.1,
+    "avg_pct_change": 0.06,
+    "up_ratio": 57.1,
     "leader": {
-      "code": "sz002506",
-      "pct": 10.2
+      "code": "sh600009",
+      "pct": 1.1
     },
-    "rank": 48
+    "rank": 20
   },
   {
-    "sector_code": "C22造纸和纸制品业",
-    "sector_name": "造纸",
-    "n_stocks": 42,
-    "composite_score": 24.7,
+    "sector_code": "B08黑色金属矿采选业",
+    "sector_name": "黑色金属矿采选",
+    "n_stocks": 6,
+    "composite_score": 24.6,
     "heat_label": "cold",
-    "dim_valuation": 9.7,
-    "dim_sentiment": 64.6,
-    "dim_technical": 4.8,
-    "avg_pct_change": 1.07,
-    "up_ratio": 71.4,
+    "dim_valuation": 20.6,
+    "dim_sentiment": 29.9,
+    "dim_technical": null,
+    "avg_pct_change": -0.24,
+    "up_ratio": 33.3,
     "leader": {
-      "code": "sz301009",
-      "pct": 5.8
+      "code": "sz001203",
+      "pct": 2.14
     },
-    "rank": 49
+    "rank": 21
+  },
+  {
+    "sector_code": "C36汽车制造业",
+    "sector_name": "汽车制造",
+    "n_stocks": 197,
+    "composite_score": 24.5,
+    "heat_label": "cold",
+    "dim_valuation": 17.2,
+    "dim_sentiment": 51.8,
+    "dim_technical": 7.0,
+    "avg_pct_change": -0.25,
+    "up_ratio": 36.5,
+    "leader": {
+      "code": "sz002406",
+      "pct": 10.06
+    },
+    "rank": 22
+  },
+  {
+    "sector_code": "A01农业",
+    "sector_name": "农业",
+    "n_stocks": 8,
+    "composite_score": 24.4,
+    "heat_label": "cold",
+    "dim_valuation": 37.0,
+    "dim_sentiment": 7.7,
+    "dim_technical": null,
+    "avg_pct_change": -1.15,
+    "up_ratio": 0.0,
+    "leader": {
+      "code": "sh600598",
+      "pct": -0.15
+    },
+    "rank": 23
+  },
+  {
+    "sector_code": "S91综合",
+    "sector_name": "S91综合",
+    "n_stocks": 7,
+    "composite_score": 24.1,
+    "heat_label": "cold",
+    "dim_valuation": 14.9,
+    "dim_sentiment": 36.3,
+    "dim_technical": null,
+    "avg_pct_change": -2.28,
+    "up_ratio": 28.6,
+    "leader": {
+      "code": "sz000609",
+      "pct": 0.59
+    },
+    "rank": 24
+  },
+  {
+    "sector_code": "I65软件和信息技术服务业",
+    "sector_name": "软件信息技术",
+    "n_stocks": 333,
+    "composite_score": 23.5,
+    "heat_label": "cold",
+    "dim_valuation": 12.2,
+    "dim_sentiment": 52.1,
+    "dim_technical": 10.0,
+    "avg_pct_change": -2.93,
+    "up_ratio": 11.4,
+    "leader": {
+      "code": "sz002642",
+      "pct": 10.04
+    },
+    "rank": 25
+  },
+  {
+    "sector_code": "E50建筑装饰、装修和其他建筑业",
+    "sector_name": "E50建筑装饰、装修和其他建筑业",
+    "n_stocks": 25,
+    "composite_score": 22.9,
+    "heat_label": "cold",
+    "dim_valuation": 18.9,
+    "dim_sentiment": 47.2,
+    "dim_technical": 4.0,
+    "avg_pct_change": -2.18,
+    "up_ratio": 24.0,
+    "leader": {
+      "code": "sz002482",
+      "pct": 10.31
+    },
+    "rank": 26
+  },
+  {
+    "sector_code": "P83教育",
+    "sector_name": "P83教育",
+    "n_stocks": 13,
+    "composite_score": 22.3,
+    "heat_label": "cold",
+    "dim_valuation": 16.8,
+    "dim_sentiment": 40.4,
+    "dim_technical": 11.5,
+    "avg_pct_change": -1.36,
+    "up_ratio": 30.8,
+    "leader": {
+      "code": "sh603377",
+      "pct": 2.81
+    },
+    "rank": 27
+  },
+  {
+    "sector_code": "I63电信、广播电视和卫星传输服务",
+    "sector_name": "电信广播电视",
+    "n_stocks": 21,
+    "composite_score": 21.5,
+    "heat_label": "cold",
+    "dim_valuation": 29.0,
+    "dim_sentiment": 23.5,
+    "dim_technical": 9.5,
+    "avg_pct_change": -2.66,
+    "up_ratio": 14.3,
+    "leader": {
+      "code": "sh600941",
+      "pct": 0.89
+    },
+    "rank": 28
+  },
+  {
+    "sector_code": "R87广播、电视、电影和录音制作业",
+    "sector_name": "文化艺术",
+    "n_stocks": 20,
+    "composite_score": 21.4,
+    "heat_label": "cold",
+    "dim_valuation": 23.9,
+    "dim_sentiment": 29.6,
+    "dim_technical": 10.0,
+    "avg_pct_change": -2.8,
+    "up_ratio": 5.0,
+    "leader": {
+      "code": "sz300027",
+      "pct": 4.59
+    },
+    "rank": 29
+  },
+  {
+    "sector_code": "G59装卸搬运和仓储业",
+    "sector_name": "G59装卸搬运和仓储业",
+    "n_stocks": 7,
+    "composite_score": 21.3,
+    "heat_label": "cold",
+    "dim_valuation": 29.0,
+    "dim_sentiment": 11.1,
+    "dim_technical": null,
+    "avg_pct_change": -1.67,
+    "up_ratio": 0.0,
+    "leader": {
+      "code": "sh603066",
+      "pct": -0.61
+    },
+    "rank": 30
+  },
+  {
+    "sector_code": "B06煤炭开采和洗选业",
+    "sector_name": "煤炭开采",
+    "n_stocks": 25,
+    "composite_score": 20.7,
+    "heat_label": "cold",
+    "dim_valuation": 25.6,
+    "dim_sentiment": 24.7,
+    "dim_technical": 10.0,
+    "avg_pct_change": -0.46,
+    "up_ratio": 40.0,
+    "leader": {
+      "code": "sh601898",
+      "pct": 1.86
+    },
+    "rank": 31
+  },
+  {
+    "sector_code": "C34通用设备制造业",
+    "sector_name": "通用设备制造",
+    "n_stocks": 230,
+    "composite_score": 20.2,
+    "heat_label": "cold",
+    "dim_valuation": 16.0,
+    "dim_sentiment": 37.1,
+    "dim_technical": 9.0,
+    "avg_pct_change": -0.97,
+    "up_ratio": 30.0,
+    "leader": {
+      "code": "sz301368",
+      "pct": 11.34
+    },
+    "rank": 32
+  },
+  {
+    "sector_code": "Q84卫生",
+    "sector_name": "Q84卫生",
+    "n_stocks": 19,
+    "composite_score": 18.9,
+    "heat_label": "cold",
+    "dim_valuation": 14.1,
+    "dim_sentiment": 33.8,
+    "dim_technical": 10.5,
+    "avg_pct_change": -1.1,
+    "up_ratio": 15.8,
+    "leader": {
+      "code": "sz002172",
+      "pct": 2.04
+    },
+    "rank": 33
+  },
+  {
+    "sector_code": "C40仪器仪表制造业",
+    "sector_name": "C40仪器仪表制造业",
+    "n_stocks": 83,
+    "composite_score": 17.9,
+    "heat_label": "cold",
+    "dim_valuation": 15.1,
+    "dim_sentiment": 32.7,
+    "dim_technical": 7.0,
+    "avg_pct_change": -1.79,
+    "up_ratio": 14.5,
+    "leader": {
+      "code": "sz002338",
+      "pct": 9.99
+    },
+    "rank": 34
+  },
+  {
+    "sector_code": "D45燃气生产和供应业",
+    "sector_name": "燃气生产供应",
+    "n_stocks": 31,
+    "composite_score": 17.8,
+    "heat_label": "cold",
+    "dim_valuation": 19.1,
+    "dim_sentiment": 22.6,
+    "dim_technical": 11.3,
+    "avg_pct_change": -0.85,
+    "up_ratio": 19.4,
+    "leader": {
+      "code": "sh603080",
+      "pct": 10.0
+    },
+    "rank": 35
+  },
+  {
+    "sector_code": "C19皮革、毛皮、羽毛及其制品和制鞋业",
+    "sector_name": "皮革制品",
+    "n_stocks": 13,
+    "composite_score": 17.6,
+    "heat_label": "cold",
+    "dim_valuation": 17.0,
+    "dim_sentiment": 20.5,
+    "dim_technical": 15.4,
+    "avg_pct_change": -1.6,
+    "up_ratio": 15.4,
+    "leader": {
+      "code": "sh603557",
+      "pct": 0.37
+    },
+    "rank": 36
+  },
+  {
+    "sector_code": "D44电力、热力生产和供应业",
+    "sector_name": "电力生产供应",
+    "n_stocks": 93,
+    "composite_score": 17.1,
+    "heat_label": "cold",
+    "dim_valuation": 18.7,
+    "dim_sentiment": 18.0,
+    "dim_technical": 14.0,
+    "avg_pct_change": -1.43,
+    "up_ratio": 20.4,
+    "leader": {
+      "code": "sz000155",
+      "pct": 3.12
+    },
+    "rank": 37
   },
   {
     "sector_code": "K70房地产业",
     "sector_name": "房地产业",
     "n_stocks": 88,
-    "composite_score": 24.6,
+    "composite_score": 16.9,
     "heat_label": "cold",
-    "dim_valuation": 10.3,
-    "dim_sentiment": 62.3,
+    "dim_valuation": 7.8,
+    "dim_sentiment": 40.1,
     "dim_technical": 6.0,
-    "avg_pct_change": 1.08,
-    "up_ratio": 72.7,
+    "avg_pct_change": -1.68,
+    "up_ratio": 20.5,
     "leader": {
       "code": "sz000736",
-      "pct": 9.94
+      "pct": 10.05
     },
-    "rank": 50
+    "rank": 38
   },
   {
-    "sector_code": "J69其他金融业",
-    "sector_name": "其他金融",
-    "n_stocks": 14,
-    "composite_score": 23.5,
+    "sector_code": "I64互联网和相关服务",
+    "sector_name": "互联网相关",
+    "n_stocks": 60,
+    "composite_score": 16.4,
     "heat_label": "cold",
-    "dim_valuation": 9.3,
-    "dim_sentiment": 66.0,
-    "dim_technical": 0.0,
-    "avg_pct_change": 2.08,
-    "up_ratio": 92.9,
+    "dim_valuation": 14.5,
+    "dim_sentiment": 31.2,
+    "dim_technical": 4.0,
+    "avg_pct_change": -1.82,
+    "up_ratio": 16.7,
     "leader": {
-      "code": "sh601519",
-      "pct": 6.22
+      "code": "sh601360",
+      "pct": 5.02
     },
-    "rank": 51
+    "rank": 39
+  },
+  {
+    "sector_code": "G58多式联运和运输代理业",
+    "sector_name": "道路运输",
+    "n_stocks": 12,
+    "composite_score": 15.7,
+    "heat_label": "cold",
+    "dim_valuation": 2.1,
+    "dim_sentiment": 41.3,
+    "dim_technical": 8.3,
+    "avg_pct_change": -0.82,
+    "up_ratio": 25.0,
+    "leader": {
+      "code": "sh605050",
+      "pct": 2.01
+    },
+    "rank": 40
+  },
+  {
+    "sector_code": "F52零售业",
+    "sector_name": "零售业",
+    "n_stocks": 92,
+    "composite_score": 15.6,
+    "heat_label": "cold",
+    "dim_valuation": 10.1,
+    "dim_sentiment": 28.5,
+    "dim_technical": 10.0,
+    "avg_pct_change": -0.61,
+    "up_ratio": 25.0,
+    "leader": {
+      "code": "sh603777",
+      "pct": 10.01
+    },
+    "rank": 41
+  },
+  {
+    "sector_code": "C17纺织业",
+    "sector_name": "纺织业",
+    "n_stocks": 45,
+    "composite_score": 14.6,
+    "heat_label": "cold",
+    "dim_valuation": 11.6,
+    "dim_sentiment": 22.0,
+    "dim_technical": 11.1,
+    "avg_pct_change": -1.21,
+    "up_ratio": 22.2,
+    "leader": {
+      "code": "sh603238",
+      "pct": 2.41
+    },
+    "rank": 42
+  },
+  {
+    "sector_code": "M74专业技术服务业",
+    "sector_name": "M74专业技术服务业",
+    "n_stocks": 76,
+    "composite_score": 14.5,
+    "heat_label": "cold",
+    "dim_valuation": 16.8,
+    "dim_sentiment": 18.9,
+    "dim_technical": 7.0,
+    "avg_pct_change": -2.31,
+    "up_ratio": 13.2,
+    "leader": {
+      "code": "sh601965",
+      "pct": 2.72
+    },
+    "rank": 43
+  },
+  {
+    "sector_code": "E49建筑安装业",
+    "sector_name": "建筑装饰",
+    "n_stocks": 5,
+    "composite_score": 14.2,
+    "heat_label": "cold",
+    "dim_valuation": 4.0,
+    "dim_sentiment": 27.7,
+    "dim_technical": null,
+    "avg_pct_change": -5.62,
+    "up_ratio": 0.0,
+    "leader": {
+      "code": "sh603163",
+      "pct": -4.56
+    },
+    "rank": 44
+  },
+  {
+    "sector_code": "C33金属制品业",
+    "sector_name": "金属制品",
+    "n_stocks": 97,
+    "composite_score": 13.9,
+    "heat_label": "cold",
+    "dim_valuation": 16.8,
+    "dim_sentiment": 21.0,
+    "dim_technical": 3.0,
+    "avg_pct_change": -0.99,
+    "up_ratio": 19.6,
+    "leader": {
+      "code": "sz301268",
+      "pct": 20.0
+    },
+    "rank": 45
+  },
+  {
+    "sector_code": "C41其他制造业",
+    "sector_name": "C41其他制造业",
+    "n_stocks": 15,
+    "composite_score": 13.3,
+    "heat_label": "cold",
+    "dim_valuation": 12.6,
+    "dim_sentiment": 21.0,
+    "dim_technical": 6.7,
+    "avg_pct_change": -1.16,
+    "up_ratio": 20.0,
+    "leader": {
+      "code": "sh605318",
+      "pct": 5.59
+    },
+    "rank": 46
+  },
+  {
+    "sector_code": "C25石油、煤炭及其他燃料加工业",
+    "sector_name": "石油加工炼焦",
+    "n_stocks": 17,
+    "composite_score": 13.2,
+    "heat_label": "cold",
+    "dim_valuation": 25.6,
+    "dim_sentiment": 9.8,
+    "dim_technical": 0.0,
+    "avg_pct_change": -1.39,
+    "up_ratio": 11.8,
+    "leader": {
+      "code": "sh600506",
+      "pct": 0.97
+    },
+    "rank": 47
+  },
+  {
+    "sector_code": "C29橡胶和塑料制品业",
+    "sector_name": "橡胶塑料",
+    "n_stocks": 124,
+    "composite_score": 13.2,
+    "heat_label": "cold",
+    "dim_valuation": 13.4,
+    "dim_sentiment": 20.3,
+    "dim_technical": 6.0,
+    "avg_pct_change": -1.26,
+    "up_ratio": 20.2,
+    "leader": {
+      "code": "sz300320",
+      "pct": 14.03
+    },
+    "rank": 48
+  },
+  {
+    "sector_code": "C37铁路、船舶、航空航天和其他运输设备制造业",
+    "sector_name": "C37铁路、船舶、航空航天和其他运输设备制造业",
+    "n_stocks": 83,
+    "composite_score": 13.2,
+    "heat_label": "cold",
+    "dim_valuation": 15.8,
+    "dim_sentiment": 15.1,
+    "dim_technical": 8.0,
+    "avg_pct_change": -1.12,
+    "up_ratio": 22.9,
+    "leader": {
+      "code": "sz003033",
+      "pct": 2.18
+    },
+    "rank": 49
+  },
+  {
+    "sector_code": "C28化学纤维制造业",
+    "sector_name": "化学纤维",
+    "n_stocks": 25,
+    "composite_score": 11.9,
+    "heat_label": "cold",
+    "dim_valuation": 9.9,
+    "dim_sentiment": 20.5,
+    "dim_technical": 6.0,
+    "avg_pct_change": -0.58,
+    "up_ratio": 36.0,
+    "leader": {
+      "code": "sh688203",
+      "pct": 3.66
+    },
+    "rank": 50
   },
   {
     "sector_code": "D46水的生产和供应业",
     "sector_name": "水的生产供应",
     "n_stocks": 21,
-    "composite_score": 22.9,
+    "composite_score": 11.8,
     "heat_label": "cold",
-    "dim_valuation": 27.6,
-    "dim_sentiment": 37.0,
-    "dim_technical": 2.4,
-    "avg_pct_change": 0.55,
-    "up_ratio": 66.7,
+    "dim_valuation": 14.5,
+    "dim_sentiment": 15.1,
+    "dim_technical": 4.8,
+    "avg_pct_change": -1.29,
+    "up_ratio": 14.3,
     "leader": {
-      "code": "sz301127",
-      "pct": 2.8
+      "code": "sz000598",
+      "pct": 1.05
+    },
+    "rank": 51
+  },
+  {
+    "sector_code": "C22造纸和纸制品业",
+    "sector_name": "造纸",
+    "n_stocks": 42,
+    "composite_score": 11.1,
+    "heat_label": "cold",
+    "dim_valuation": 7.4,
+    "dim_sentiment": 23.5,
+    "dim_technical": 3.6,
+    "avg_pct_change": -1.48,
+    "up_ratio": 19.0,
+    "leader": {
+      "code": "sh600356",
+      "pct": 4.04
     },
     "rank": 52
   },
   {
-    "sector_code": "B11开采专业及辅助性活动",
-    "sector_name": "开采辅助",
-    "n_stocks": 14,
-    "composite_score": 22.4,
+    "sector_code": "E48土木工程建筑业",
+    "sector_name": "土木工程",
+    "n_stocks": 64,
+    "composite_score": 10.5,
     "heat_label": "cold",
-    "dim_valuation": 12.0,
-    "dim_sentiment": 47.9,
-    "dim_technical": 10.7,
-    "avg_pct_change": 1.07,
-    "up_ratio": 85.7,
+    "dim_valuation": 8.0,
+    "dim_sentiment": 21.2,
+    "dim_technical": 3.0,
+    "avg_pct_change": -0.54,
+    "up_ratio": 26.6,
     "leader": {
-      "code": "sz002629",
-      "pct": 3.16
+      "code": "sz000010",
+      "pct": 9.68
     },
     "rank": 53
   },
   {
-    "sector_code": "C29橡胶和塑料制品业",
-    "sector_name": "橡胶塑料",
-    "n_stocks": 123,
-    "composite_score": 22.3,
+    "sector_code": "L72商务服务业",
+    "sector_name": "商务服务",
+    "n_stocks": 74,
+    "composite_score": 10.5,
     "heat_label": "cold",
-    "dim_valuation": 12.7,
-    "dim_sentiment": 49.4,
-    "dim_technical": 8.0,
-    "avg_pct_change": 2.31,
-    "up_ratio": 87.8,
+    "dim_valuation": 11.8,
+    "dim_sentiment": 12.1,
+    "dim_technical": 7.0,
+    "avg_pct_change": -1.82,
+    "up_ratio": 13.5,
     "leader": {
-      "code": "sz301237",
-      "pct": 13.84
+      "code": "sz000796",
+      "pct": 9.95
     },
     "rank": 54
   },
@@ -921,50 +921,50 @@
     "sector_code": "C42废弃资源综合利用业",
     "sector_name": "C42废弃资源综合利用业",
     "n_stocks": 20,
-    "composite_score": 22.1,
+    "composite_score": 10.4,
     "heat_label": "cold",
-    "dim_valuation": 9.3,
-    "dim_sentiment": 51.3,
+    "dim_valuation": 9.5,
+    "dim_sentiment": 12.1,
     "dim_technical": 10.0,
-    "avg_pct_change": 2.16,
-    "up_ratio": 95.0,
+    "avg_pct_change": -0.91,
+    "up_ratio": 15.0,
     "leader": {
       "code": "sz000573",
-      "pct": 10.06
+      "pct": 10.04
     },
     "rank": 55
   },
   {
-    "sector_code": "C23印刷和记录媒介复制业",
-    "sector_name": "C23印刷和记录媒介复制业",
-    "n_stocks": 13,
-    "composite_score": 21.7,
+    "sector_code": "B09有色金属矿采选业",
+    "sector_name": "有色金属矿采选",
+    "n_stocks": 28,
+    "composite_score": 10.3,
     "heat_label": "cold",
-    "dim_valuation": 11.4,
-    "dim_sentiment": 53.4,
-    "dim_technical": 3.8,
-    "avg_pct_change": 1.8,
-    "up_ratio": 84.6,
+    "dim_valuation": 9.0,
+    "dim_sentiment": 20.5,
+    "dim_technical": 1.8,
+    "avg_pct_change": -0.46,
+    "up_ratio": 25.0,
     "leader": {
-      "code": "sz002117",
-      "pct": 4.49
+      "code": "sh600259",
+      "pct": 4.11
     },
     "rank": 56
   },
   {
-    "sector_code": "N77生态保护和环境治理业",
-    "sector_name": "N77生态保护和环境治理业",
-    "n_stocks": 65,
-    "composite_score": 21.6,
+    "sector_code": "C38电气机械和器材制造业",
+    "sector_name": "电气机械器材",
+    "n_stocks": 332,
+    "composite_score": 10.1,
     "heat_label": "cold",
-    "dim_valuation": 12.4,
-    "dim_sentiment": 45.6,
-    "dim_technical": 10.0,
-    "avg_pct_change": 1.64,
-    "up_ratio": 83.1,
+    "dim_valuation": 11.1,
+    "dim_sentiment": 12.8,
+    "dim_technical": 6.0,
+    "avg_pct_change": -1.94,
+    "up_ratio": 13.0,
     "leader": {
-      "code": "sh688679",
-      "pct": 11.09
+      "code": "sz300068",
+      "pct": 19.84
     },
     "rank": 57
   },
@@ -972,220 +972,220 @@
     "sector_code": "C35专用设备制造业",
     "sector_name": "专用设备制造",
     "n_stocks": 359,
-    "composite_score": 21.4,
+    "composite_score": 9.9,
     "heat_label": "cold",
-    "dim_valuation": 11.4,
-    "dim_sentiment": 51.3,
-    "dim_technical": 5.0,
-    "avg_pct_change": 2.25,
-    "up_ratio": 86.9,
+    "dim_valuation": 7.1,
+    "dim_sentiment": 20.5,
+    "dim_technical": 3.0,
+    "avg_pct_change": -1.6,
+    "up_ratio": 21.2,
     "leader": {
-      "code": "sz300307",
-      "pct": 19.95
+      "code": "sh688215",
+      "pct": 14.51
     },
     "rank": 58
   },
   {
-    "sector_code": "F51批发业",
-    "sector_name": "批发业",
-    "n_stocks": 90,
-    "composite_score": 20.4,
+    "sector_code": "C23印刷和记录媒介复制业",
+    "sector_name": "C23印刷和记录媒介复制业",
+    "n_stocks": 13,
+    "composite_score": 9.6,
     "heat_label": "cold",
-    "dim_valuation": 11.6,
-    "dim_sentiment": 49.6,
-    "dim_technical": 3.0,
-    "avg_pct_change": 1.73,
-    "up_ratio": 88.9,
+    "dim_valuation": 8.8,
+    "dim_sentiment": 16.6,
+    "dim_technical": 3.8,
+    "avg_pct_change": -2.21,
+    "up_ratio": 0.0,
     "leader": {
-      "code": "sh603108",
-      "pct": 9.97
+      "code": "sz002191",
+      "pct": 0.0
     },
     "rank": 59
   },
   {
-    "sector_code": "C28化学纤维制造业",
-    "sector_name": "化学纤维",
-    "n_stocks": 25,
-    "composite_score": 20.3,
+    "sector_code": "B11开采专业及辅助性活动",
+    "sector_name": "开采辅助",
+    "n_stocks": 14,
+    "composite_score": 9.5,
     "heat_label": "cold",
-    "dim_valuation": 10.1,
-    "dim_sentiment": 48.1,
-    "dim_technical": 6.0,
-    "avg_pct_change": 1.77,
-    "up_ratio": 92.0,
+    "dim_valuation": 7.6,
+    "dim_sentiment": 10.9,
+    "dim_technical": 10.7,
+    "avg_pct_change": -1.77,
+    "up_ratio": 14.3,
     "leader": {
-      "code": "sh600889",
-      "pct": 5.75
+      "code": "sh600968",
+      "pct": 0.67
     },
     "rank": 60
-  },
-  {
-    "sector_code": "C20木材加工和木、竹、藤、棕、草制品业",
-    "sector_name": "C20木材加工和木、竹、藤、棕、草制品业",
-    "n_stocks": 13,
-    "composite_score": 20.0,
-    "heat_label": "cold",
-    "dim_valuation": 8.9,
-    "dim_sentiment": 47.1,
-    "dim_technical": 7.7,
-    "avg_pct_change": 2.26,
-    "up_ratio": 84.6,
-    "leader": {
-      "code": "sh603226",
-      "pct": 5.84
-    },
-    "rank": 61
-  },
-  {
-    "sector_code": "C27医药制造业",
-    "sector_name": "医药制造",
-    "n_stocks": 308,
-    "composite_score": 19.9,
-    "heat_label": "cold",
-    "dim_valuation": 8.2,
-    "dim_sentiment": 48.3,
-    "dim_technical": 7.0,
-    "avg_pct_change": 1.74,
-    "up_ratio": 83.4,
-    "leader": {
-      "code": "sz300239",
-      "pct": 10.22
-    },
-    "rank": 62
   },
   {
     "sector_code": "C30非金属矿物制品业",
     "sector_name": "非金属矿物制品",
     "n_stocks": 105,
-    "composite_score": 19.8,
+    "composite_score": 9.4,
     "heat_label": "cold",
-    "dim_valuation": 12.0,
-    "dim_sentiment": 46.9,
+    "dim_valuation": 14.1,
+    "dim_sentiment": 9.4,
     "dim_technical": 3.0,
-    "avg_pct_change": 1.73,
-    "up_ratio": 83.8,
+    "avg_pct_change": -1.54,
+    "up_ratio": 18.1,
     "leader": {
-      "code": "sh603578",
-      "pct": 10.06
-    },
-    "rank": 63
-  },
-  {
-    "sector_code": "C26化学原料和化学制品制造业",
-    "sector_name": "化学原料",
-    "n_stocks": 352,
-    "composite_score": 19.1,
-    "heat_label": "cold",
-    "dim_valuation": 9.1,
-    "dim_sentiment": 48.7,
-    "dim_technical": 3.0,
-    "avg_pct_change": 1.74,
-    "up_ratio": 89.2,
-    "leader": {
-      "code": "sh600165",
-      "pct": 10.17
-    },
-    "rank": 64
-  },
-  {
-    "sector_code": "C39计算机、通信和其他电子设备制造业",
-    "sector_name": "计算机通信电子",
-    "n_stocks": 653,
-    "composite_score": 19.0,
-    "heat_label": "cold",
-    "dim_valuation": 11.0,
-    "dim_sentiment": 45.8,
-    "dim_technical": 3.0,
-    "avg_pct_change": 2.19,
-    "up_ratio": 85.5,
-    "leader": {
-      "code": "sh688489",
-      "pct": 20.0
-    },
-    "rank": 65
-  },
-  {
-    "sector_code": "E48土木工程建筑业",
-    "sector_name": "土木工程",
-    "n_stocks": 64,
-    "composite_score": 18.9,
-    "heat_label": "cold",
-    "dim_valuation": 9.1,
-    "dim_sentiment": 48.8,
-    "dim_technical": 2.0,
-    "avg_pct_change": 1.5,
-    "up_ratio": 81.2,
-    "leader": {
-      "code": "sh603955",
+      "code": "sz002918",
       "pct": 10.01
     },
-    "rank": 66
+    "rank": 61
   },
   {
-    "sector_code": "J67资本市场服务",
-    "sector_name": "资本市场服务",
-    "n_stocks": 54,
-    "composite_score": 18.4,
+    "sector_code": "N77生态保护和环境治理业",
+    "sector_name": "N77生态保护和环境治理业",
+    "n_stocks": 65,
+    "composite_score": 8.5,
     "heat_label": "cold",
-    "dim_valuation": 5.9,
-    "dim_sentiment": 53.4,
-    "dim_technical": 0.0,
-    "avg_pct_change": 1.52,
-    "up_ratio": 100.0,
+    "dim_valuation": 9.9,
+    "dim_sentiment": 9.0,
+    "dim_technical": 6.0,
+    "avg_pct_change": -1.83,
+    "up_ratio": 10.8,
     "leader": {
-      "code": "sz002670",
-      "pct": 5.21
+      "code": "sz301148",
+      "pct": 16.38
     },
-    "rank": 67
+    "rank": 62
+  },
+  {
+    "sector_code": "C27医药制造业",
+    "sector_name": "医药制造",
+    "n_stocks": 308,
+    "composite_score": 8.3,
+    "heat_label": "cold",
+    "dim_valuation": 6.7,
+    "dim_sentiment": 12.8,
+    "dim_technical": 6.0,
+    "avg_pct_change": -0.97,
+    "up_ratio": 16.2,
+    "leader": {
+      "code": "sz301277",
+      "pct": 13.58
+    },
+    "rank": 63
   },
   {
     "sector_code": "C32有色金属冶炼和压延加工业",
     "sector_name": "有色金属冶炼",
     "n_stocks": 87,
-    "composite_score": 15.7,
+    "composite_score": 8.2,
     "heat_label": "cold",
-    "dim_valuation": 7.4,
-    "dim_sentiment": 41.6,
+    "dim_valuation": 5.9,
+    "dim_sentiment": 18.6,
     "dim_technical": 1.0,
-    "avg_pct_change": 1.42,
-    "up_ratio": 80.5,
+    "avg_pct_change": -1.01,
+    "up_ratio": 21.8,
     "leader": {
       "code": "sz002501",
-      "pct": 10.13
+      "pct": 10.34
+    },
+    "rank": 64
+  },
+  {
+    "sector_code": "F51批发业",
+    "sector_name": "批发业",
+    "n_stocks": 90,
+    "composite_score": 8.1,
+    "heat_label": "cold",
+    "dim_valuation": 8.6,
+    "dim_sentiment": 9.6,
+    "dim_technical": 6.0,
+    "avg_pct_change": -1.37,
+    "up_ratio": 18.9,
+    "leader": {
+      "code": "sh603071",
+      "pct": 4.64
+    },
+    "rank": 65
+  },
+  {
+    "sector_code": "C20木材加工和木、竹、藤、棕、草制品业",
+    "sector_name": "C20木材加工和木、竹、藤、棕、草制品业",
+    "n_stocks": 13,
+    "composite_score": 7.5,
+    "heat_label": "cold",
+    "dim_valuation": 8.2,
+    "dim_sentiment": 10.3,
+    "dim_technical": 3.8,
+    "avg_pct_change": -1.83,
+    "up_ratio": 15.4,
+    "leader": {
+      "code": "sz001211",
+      "pct": 2.84
+    },
+    "rank": 66
+  },
+  {
+    "sector_code": "J69其他金融业",
+    "sector_name": "其他金融",
+    "n_stocks": 14,
+    "composite_score": 6.6,
+    "heat_label": "cold",
+    "dim_valuation": 3.4,
+    "dim_sentiment": 17.4,
+    "dim_technical": 0.0,
+    "avg_pct_change": -1.91,
+    "up_ratio": 7.1,
+    "leader": {
+      "code": "sz000009",
+      "pct": 0.32
+    },
+    "rank": 67
+  },
+  {
+    "sector_code": "C39计算机、通信和其他电子设备制造业",
+    "sector_name": "计算机通信电子",
+    "n_stocks": 653,
+    "composite_score": 6.5,
+    "heat_label": "cold",
+    "dim_valuation": 6.9,
+    "dim_sentiment": 9.4,
+    "dim_technical": 3.0,
+    "avg_pct_change": -3.33,
+    "up_ratio": 9.2,
+    "leader": {
+      "code": "sh603712",
+      "pct": 10.03
     },
     "rank": 68
   },
   {
-    "sector_code": "B06煤炭开采和洗选业",
-    "sector_name": "煤炭开采",
-    "n_stocks": 25,
-    "composite_score": 15.1,
+    "sector_code": "J67资本市场服务",
+    "sector_name": "资本市场服务",
+    "n_stocks": 54,
+    "composite_score": 6.1,
     "heat_label": "cold",
-    "dim_valuation": 19.2,
-    "dim_sentiment": 16.6,
-    "dim_technical": 8.0,
-    "avg_pct_change": -0.51,
-    "up_ratio": 16.0,
+    "dim_valuation": 5.0,
+    "dim_sentiment": 13.8,
+    "dim_technical": 0.0,
+    "avg_pct_change": -0.79,
+    "up_ratio": 9.3,
     "leader": {
-      "code": "sh601001",
-      "pct": 1.2
+      "code": "sh600053",
+      "pct": 0.83
     },
     "rank": 69
   },
   {
-    "sector_code": "B09有色金属矿采选业",
-    "sector_name": "有色金属矿采选",
-    "n_stocks": 28,
-    "composite_score": 13.1,
+    "sector_code": "C26化学原料和化学制品制造业",
+    "sector_name": "化学原料",
+    "n_stocks": 351,
+    "composite_score": 5.5,
     "heat_label": "cold",
-    "dim_valuation": 10.3,
-    "dim_sentiment": 28.0,
-    "dim_technical": 1.8,
-    "avg_pct_change": -0.69,
-    "up_ratio": 39.3,
+    "dim_valuation": 4.8,
+    "dim_sentiment": 10.0,
+    "dim_technical": 2.0,
+    "avg_pct_change": -1.2,
+    "up_ratio": 19.4,
     "leader": {
-      "code": "sh600259",
-      "pct": 2.16
+      "code": "sz000985",
+      "pct": 10.02
     },
     "rank": 70
   }
