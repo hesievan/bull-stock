@@ -3,62 +3,62 @@
     "sw_code": "801780",
     "sw_name": "银行",
     "sw_level": "l1",
-    "trade_date": "2026-12-23",
+    "trade_date": "2026-12-24",
     "n_stocks": 42,
     "n_with_data": 42,
-    "avg_pct_change": 1.18,
-    "vs_market_pct": 3.47,
-    "up_count": 40,
-    "down_count": 0,
-    "up_ratio": 95.2,
-    "med_pe": 6.49,
+    "avg_pct_change": -0.42,
+    "vs_market_pct": -0.93,
+    "up_count": 10,
+    "down_count": 29,
+    "up_ratio": 23.8,
+    "med_pe": 6.48,
     "med_pb": 0.56,
-    "total_mv": 1740247110.93,
-    "avg_mv": 41434455.02,
-    "total_amount": 33770766.57,
-    "composite_score": 83.9,
-    "heat_label": "hot",
-    "score_valuation": 98.7,
-    "score_turnover": 60.5,
-    "score_up_ratio": 92.5,
+    "total_mv": 1737622659.68,
+    "avg_mv": 41371968.09,
+    "total_amount": 26040586.29,
+    "composite_score": 59.3,
+    "heat_label": "warm",
+    "score_valuation": 97.5,
+    "score_turnover": 46.6,
+    "score_up_ratio": 33.9,
     "top_gainers": [
       {
-        "stock_code": "sh601577",
-        "stock_name": "长沙银行",
-        "pct_change": 2.77
+        "stock_code": "sh601229",
+        "stock_name": "上海银行",
+        "pct_change": 0.7
       },
       {
-        "stock_code": "sz002948",
-        "stock_name": "青岛银行",
-        "pct_change": 2.58
+        "stock_code": "sh600016",
+        "stock_name": "民生银行",
+        "pct_change": 0.57
       },
       {
-        "stock_code": "sz002966",
-        "stock_name": "苏州银行",
-        "pct_change": 2.42
+        "stock_code": "sh601658",
+        "stock_name": "邮储银行",
+        "pct_change": 0.52
       }
     ],
     "top_losers": [
       {
-        "stock_code": "sz002936",
-        "stock_name": "郑州银行",
-        "pct_change": 0.0
+        "stock_code": "sh601528",
+        "stock_name": "瑞丰银行",
+        "pct_change": -1.45
       },
       {
-        "stock_code": "sz001227",
-        "stock_name": "兰州银行",
-        "pct_change": 0.0
+        "stock_code": "sh601577",
+        "stock_name": "长沙银行",
+        "pct_change": -1.45
       },
       {
-        "stock_code": "sh601825",
-        "stock_name": "沪农商行",
-        "pct_change": 0.1
+        "stock_code": "sz002966",
+        "stock_name": "苏州银行",
+        "pct_change": -1.34
       }
     ],
-    "index_close": 4470.59,
-    "index_pct_change": 1.34,
-    "index_pe": 8.0,
-    "index_pe_ttm": 7.77,
+    "index_close": 4458.97,
+    "index_pct_change": -0.26,
+    "index_pe": 7.99,
+    "index_pe_ttm": 7.76,
     "index_pb": 0.73,
     "index_div_yield": 4.75,
     "rank": 1
@@ -67,60 +67,60 @@
     "sw_code": "801125",
     "sw_name": "白酒",
     "sw_level": "l2",
-    "trade_date": "2026-12-23",
+    "trade_date": "2026-12-24",
     "n_stocks": 19,
     "n_with_data": 19,
-    "avg_pct_change": -1.86,
-    "vs_market_pct": 0.43,
-    "up_count": 4,
-    "down_count": 15,
-    "up_ratio": 21.1,
-    "med_pe": 26.34,
-    "med_pb": 2.33,
-    "total_mv": 281578159.4,
-    "avg_mv": 14819903.13,
-    "total_amount": 13405551.46,
-    "composite_score": 61.4,
+    "avg_pct_change": -1.74,
+    "vs_market_pct": -2.25,
+    "up_count": 0,
+    "down_count": 19,
+    "up_ratio": 0.0,
+    "med_pe": 26.07,
+    "med_pb": 2.28,
+    "total_mv": 279637587.21,
+    "avg_mv": 14717767.75,
+    "total_amount": 8339014.63,
+    "composite_score": 46.1,
     "heat_label": "warm",
-    "score_valuation": 70.6,
-    "score_turnover": 75.2,
-    "score_up_ratio": 38.5,
+    "score_valuation": 67.6,
+    "score_turnover": 57.6,
+    "score_up_ratio": 13.0,
     "top_gainers": [
       {
-        "stock_code": "sz000568",
-        "stock_name": "泸州老窖",
-        "pct_change": 1.22
+        "stock_code": "sz002304",
+        "stock_name": "洋河股份",
+        "pct_change": -0.25
+      },
+      {
+        "stock_code": "sh603589",
+        "stock_name": "口子窖",
+        "pct_change": -0.3
       },
       {
         "stock_code": "sh600519",
         "stock_name": "贵州茅台",
-        "pct_change": 0.38
-      },
-      {
-        "stock_code": "sh600809",
-        "stock_name": "山西汾酒",
-        "pct_change": 0.16
+        "pct_change": -0.59
       }
     ],
     "top_losers": [
       {
-        "stock_code": "sh603919",
-        "stock_name": "金徽酒",
-        "pct_change": -4.41
+        "stock_code": "sz000995",
+        "stock_name": "皇台酒业",
+        "pct_change": -8.04
       },
       {
         "stock_code": "sz000799",
         "stock_name": "酒鬼酒",
-        "pct_change": -4.23
+        "pct_change": -4.29
       },
       {
         "stock_code": "sh600199",
         "stock_name": "金种子酒",
-        "pct_change": -3.71
+        "pct_change": -3.11
       }
     ],
-    "index_close": 41692.01,
-    "index_pct_change": 0.11,
+    "index_close": 41395.77,
+    "index_pct_change": -0.71,
     "index_pe": null,
     "index_pe_ttm": null,
     "index_pb": null,
@@ -128,656 +128,656 @@
     "rank": 2
   },
   {
-    "sw_code": "801194",
-    "sw_name": "保险",
-    "sw_level": "l2",
-    "trade_date": "2026-12-23",
-    "n_stocks": 5,
-    "n_with_data": 5,
-    "avg_pct_change": 1.12,
-    "vs_market_pct": 3.41,
-    "up_count": 5,
-    "down_count": 0,
-    "up_ratio": 100.0,
-    "med_pe": null,
-    "med_pb": null,
-    "total_mv": 275679069.39,
-    "avg_mv": 55135813.88,
-    "total_amount": 5318339.25,
-    "composite_score": 56.9,
-    "heat_label": "warm",
-    "score_valuation": null,
-    "score_turnover": 13.9,
-    "score_up_ratio": 100.0,
-    "top_gainers": [
-      {
-        "stock_code": "sh601319",
-        "stock_name": "中国人保",
-        "pct_change": 2.85
-      },
-      {
-        "stock_code": "sh601318",
-        "stock_name": "中国平安",
-        "pct_change": 1.18
-      },
-      {
-        "stock_code": "sh601601",
-        "stock_name": "中国太保",
-        "pct_change": 0.96
-      }
-    ],
-    "top_losers": [
-      {
-        "stock_code": "sh601628",
-        "stock_name": "中国人寿",
-        "pct_change": 0.17
-      },
-      {
-        "stock_code": "sh601336",
-        "stock_name": "新华保险",
-        "pct_change": 0.46
-      },
-      {
-        "stock_code": "sh601601",
-        "stock_name": "中国太保",
-        "pct_change": 0.96
-      }
-    ],
-    "index_close": 1188.51,
-    "index_pct_change": 1.08,
-    "index_pe": null,
-    "index_pe_ttm": null,
-    "index_pb": null,
-    "index_div_yield": null,
-    "rank": 3
-  },
-  {
     "sw_code": "801120",
     "sw_name": "食品饮料",
     "sw_level": "l1",
-    "trade_date": "2026-12-23",
+    "trade_date": "2026-12-24",
     "n_stocks": 121,
     "n_with_data": 121,
-    "avg_pct_change": -1.45,
-    "vs_market_pct": 0.84,
-    "up_count": 22,
-    "down_count": 98,
-    "up_ratio": 18.2,
-    "med_pe": 26.3,
-    "med_pb": 2.27,
-    "total_mv": 418048643.35,
-    "avg_mv": 3454947.47,
-    "total_amount": 31433639.18,
-    "composite_score": 50.2,
+    "avg_pct_change": -1.43,
+    "vs_market_pct": -1.94,
+    "up_count": 14,
+    "down_count": 106,
+    "up_ratio": 11.6,
+    "med_pe": 26.5,
+    "med_pb": 2.23,
+    "total_mv": 414786716.51,
+    "avg_mv": 3427989.39,
+    "total_amount": 22658785.9,
+    "composite_score": 40.3,
     "heat_label": "warm",
-    "score_valuation": 38.2,
-    "score_turnover": 89.1,
-    "score_up_ratio": 23.4,
+    "score_valuation": 39.5,
+    "score_turnover": 68.1,
+    "score_up_ratio": 13.4,
     "top_gainers": [
       {
-        "stock_code": "sh603696",
-        "stock_name": "安记食品",
-        "pct_change": 10.03
+        "stock_code": "sh603755",
+        "stock_name": "日辰股份",
+        "pct_change": 10.0
       },
-      {
-        "stock_code": "sh603719",
-        "stock_name": "良品铺子",
-        "pct_change": 5.92
-      },
-      {
-        "stock_code": "sz000639",
-        "stock_name": "ST西王",
-        "pct_change": 4.08
-      }
-    ],
-    "top_losers": [
       {
         "stock_code": "sz002719",
         "stock_name": "ST麦趣",
-        "pct_change": -9.8
+        "pct_change": 4.66
       },
       {
         "stock_code": "sh600530",
         "stock_name": "交大昂立",
-        "pct_change": -7.4
-      },
-      {
-        "stock_code": "sh603711",
-        "stock_name": "香飘飘",
-        "pct_change": -6.9
+        "pct_change": 3.65
       }
     ],
-    "index_close": 15529.52,
-    "index_pct_change": -0.24,
-    "index_pe": 22.17,
-    "index_pe_ttm": 23.37,
-    "index_pb": 3.97,
-    "index_div_yield": 4.26,
-    "rank": 4
+    "top_losers": [
+      {
+        "stock_code": "sz002650",
+        "stock_name": "ST加加",
+        "pct_change": -10.0
+      },
+      {
+        "stock_code": "sz002726",
+        "stock_name": "ST龙大",
+        "pct_change": -9.63
+      },
+      {
+        "stock_code": "sz000995",
+        "stock_name": "皇台酒业",
+        "pct_change": -8.04
+      }
+    ],
+    "index_close": 15415.17,
+    "index_pct_change": -0.74,
+    "index_pe": 22.01,
+    "index_pe_ttm": 23.2,
+    "index_pb": 3.95,
+    "index_div_yield": 4.29,
+    "rank": 3
   },
   {
     "sw_code": "801180",
     "sw_name": "房地产",
     "sw_level": "l1",
-    "trade_date": "2026-12-23",
+    "trade_date": "2026-12-24",
     "n_stocks": 94,
     "n_with_data": 94,
-    "avg_pct_change": -3.19,
-    "vs_market_pct": -0.9,
-    "up_count": 11,
-    "down_count": 83,
-    "up_ratio": 11.7,
-    "med_pe": 32.32,
+    "avg_pct_change": -0.73,
+    "vs_market_pct": -1.24,
+    "up_count": 24,
+    "down_count": 56,
+    "up_ratio": 25.5,
+    "med_pe": 32.24,
     "med_pb": 0.89,
-    "total_mv": 80312357.57,
-    "avg_mv": 854386.78,
-    "total_amount": 13457380.49,
-    "composite_score": 27.7,
+    "total_mv": 79869891.34,
+    "avg_mv": 849679.7,
+    "total_amount": 12817456.51,
+    "composite_score": 34.4,
     "heat_label": "cold",
-    "score_valuation": 21.0,
-    "score_turnover": 46.6,
-    "score_up_ratio": 15.5,
+    "score_valuation": 18.9,
+    "score_turnover": 47.1,
+    "score_up_ratio": 37.2,
     "top_gainers": [
+      {
+        "stock_code": "sh600376",
+        "stock_name": "首开股份",
+        "pct_change": 9.9
+      },
       {
         "stock_code": "sz000573",
         "stock_name": "粤宏远A",
-        "pct_change": 9.93
-      },
-      {
-        "stock_code": "sz001914",
-        "stock_name": "招商积余",
-        "pct_change": 2.85
-      },
-      {
-        "stock_code": "sz000609",
-        "stock_name": "*ST中迪",
-        "pct_change": 2.79
-      }
-    ],
-    "top_losers": [
-      {
-        "stock_code": "sz000926",
-        "stock_name": "福星股份",
-        "pct_change": -10.14
+        "pct_change": 9.04
       },
       {
         "stock_code": "sh600606",
         "stock_name": "绿地控股",
-        "pct_change": -9.89
-      },
-      {
-        "stock_code": "sh600376",
-        "stock_name": "首开股份",
-        "pct_change": -9.85
-      }
-    ],
-    "index_close": 1560.96,
-    "index_pct_change": -2.16,
-    "index_pe": 8.3,
-    "index_pe_ttm": 6.9,
-    "index_pb": 0.74,
-    "index_div_yield": 2.2,
-    "rank": 5
-  },
-  {
-    "sw_code": "801950",
-    "sw_name": "煤炭",
-    "sw_level": "l1",
-    "trade_date": "2026-12-23",
-    "n_stocks": 33,
-    "n_with_data": 33,
-    "avg_pct_change": -1.14,
-    "vs_market_pct": 1.15,
-    "up_count": 12,
-    "down_count": 20,
-    "up_ratio": 36.4,
-    "med_pe": 17.11,
-    "med_pb": 1.12,
-    "total_mv": 229371548.23,
-    "avg_mv": 6950652.98,
-    "total_amount": 7718439.15,
-    "composite_score": 18.1,
-    "heat_label": "cold",
-    "score_valuation": 5.5,
-    "score_turnover": 6.3,
-    "score_up_ratio": 42.7,
-    "top_gainers": [
-      {
-        "stock_code": "sz002128",
-        "stock_name": "电投能源",
-        "pct_change": 2.01
-      },
-      {
-        "stock_code": "sh600985",
-        "stock_name": "淮北矿业",
-        "pct_change": 1.98
-      },
-      {
-        "stock_code": "sh601088",
-        "stock_name": "中国神华",
-        "pct_change": 1.74
+        "pct_change": 7.32
       }
     ],
     "top_losers": [
       {
-        "stock_code": "sh600408",
-        "stock_name": "安泰集团",
-        "pct_change": -6.86
-      },
-      {
-        "stock_code": "sz000571",
-        "stock_name": "新大洲A",
-        "pct_change": -5.63
-      },
-      {
-        "stock_code": "sh601011",
-        "stock_name": "宝泰隆",
-        "pct_change": -5.56
-      }
-    ],
-    "index_close": 3310.83,
-    "index_pct_change": 0.65,
-    "index_pe": 19.31,
-    "index_pe_ttm": 16.64,
-    "index_pb": 1.87,
-    "index_div_yield": 4.76,
-    "rank": 6
-  },
-  {
-    "sw_code": "801160",
-    "sw_name": "公用事业",
-    "sw_level": "l1",
-    "trade_date": "2026-12-23",
-    "n_stocks": 137,
-    "n_with_data": 137,
-    "avg_pct_change": -1.52,
-    "vs_market_pct": 0.77,
-    "up_count": 26,
-    "down_count": 110,
-    "up_ratio": 19.0,
-    "med_pe": 24.88,
-    "med_pb": 1.39,
-    "total_mv": 407141790.45,
-    "avg_mv": 2971837.89,
-    "total_amount": 26073372.6,
-    "composite_score": 16.2,
-    "heat_label": "cold",
-    "score_valuation": 18.1,
-    "score_turnover": 13.9,
-    "score_up_ratio": 16.7,
-    "top_gainers": [
-      {
-        "stock_code": "sh603071",
-        "stock_name": "物产环能",
-        "pct_change": 4.12
-      },
-      {
-        "stock_code": "sz000155",
-        "stock_name": "川能动力",
-        "pct_change": 4.11
-      },
-      {
-        "stock_code": "sh603080",
-        "stock_name": "新疆火炬",
-        "pct_change": 3.49
-      }
-    ],
-    "top_losers": [
-      {
-        "stock_code": "sh600396",
-        "stock_name": "华电辽能",
-        "pct_change": -9.77
-      },
-      {
-        "stock_code": "sh600719",
-        "stock_name": "大连热电",
-        "pct_change": -8.15
-      },
-      {
-        "stock_code": "sz002256",
-        "stock_name": "兆新股份",
-        "pct_change": -7.59
-      }
-    ],
-    "index_close": 2361.51,
-    "index_pct_change": -0.46,
-    "index_pe": 18.04,
-    "index_pe_ttm": 22.4,
-    "index_pb": 1.65,
-    "index_div_yield": 2.76,
-    "rank": 7
-  },
-  {
-    "sw_code": "801050",
-    "sw_name": "有色金属",
-    "sw_level": "l1",
-    "trade_date": "2026-12-23",
-    "n_stocks": 141,
-    "n_with_data": 141,
-    "avg_pct_change": -1.94,
-    "vs_market_pct": 0.35,
-    "up_count": 18,
-    "down_count": 122,
-    "up_ratio": 12.8,
-    "med_pe": 22.58,
-    "med_pb": 2.4,
-    "total_mv": 412167397.08,
-    "avg_mv": 2923173.03,
-    "total_amount": 58809720.83,
-    "composite_score": 14.1,
-    "heat_label": "cold",
-    "score_valuation": 5.9,
-    "score_turnover": 17.6,
-    "score_up_ratio": 18.8,
-    "top_gainers": [
-      {
-        "stock_code": "sz000795",
-        "stock_name": "英洛华",
-        "pct_change": 10.03
-      },
-      {
-        "stock_code": "sh688077",
-        "stock_name": "大地熊",
-        "pct_change": 8.06
-      },
-      {
-        "stock_code": "sh605208",
-        "stock_name": "永茂泰",
-        "pct_change": 3.34
-      }
-    ],
-    "top_losers": [
-      {
-        "stock_code": "sz300835",
-        "stock_name": "龙磁科技",
-        "pct_change": -8.95
-      },
-      {
-        "stock_code": "sz002428",
-        "stock_name": "云南锗业",
-        "pct_change": -7.41
-      },
-      {
-        "stock_code": "sh605376",
-        "stock_name": "博迁新材",
-        "pct_change": -7.11
-      }
-    ],
-    "index_close": 6021.76,
-    "index_pct_change": -1.21,
-    "index_pe": 18.14,
-    "index_pe_ttm": 11.83,
-    "index_pb": 2.34,
-    "index_div_yield": 1.83,
-    "rank": 8
-  },
-  {
-    "sw_code": "801790",
-    "sw_name": "非银金融",
-    "sw_level": "l1",
-    "trade_date": "2026-12-23",
-    "n_stocks": 78,
-    "n_with_data": 78,
-    "avg_pct_change": -0.96,
-    "vs_market_pct": 1.33,
-    "up_count": 14,
-    "down_count": 63,
-    "up_ratio": 17.9,
-    "med_pe": 14.0,
-    "med_pb": 1.02,
-    "total_mv": 632452058.42,
-    "avg_mv": 8108359.72,
-    "total_amount": 20009849.59,
-    "composite_score": 12.6,
-    "heat_label": "cold",
-    "score_valuation": 2.5,
-    "score_turnover": 1.3,
-    "score_up_ratio": 33.9,
-    "top_gainers": [
-      {
-        "stock_code": "sh601319",
-        "stock_name": "中国人保",
-        "pct_change": 2.85
-      },
-      {
-        "stock_code": "sh600053",
-        "stock_name": "*ST九鼎",
-        "pct_change": 1.31
-      },
-      {
-        "stock_code": "sh601318",
-        "stock_name": "中国平安",
-        "pct_change": 1.18
-      }
-    ],
-    "top_losers": [
-      {
-        "stock_code": "sz000567",
-        "stock_name": "海德股份",
-        "pct_change": -4.61
-      },
-      {
-        "stock_code": "sh600643",
-        "stock_name": "爱建集团",
-        "pct_change": -3.79
-      },
-      {
-        "stock_code": "sz000712",
-        "stock_name": "锦龙股份",
-        "pct_change": -3.2
-      }
-    ],
-    "index_close": 1601.86,
-    "index_pct_change": -0.08,
-    "index_pe": 9.3,
-    "index_pe_ttm": 10.99,
-    "index_pb": 1.1,
-    "index_div_yield": 2.59,
-    "rank": 9
-  },
-  {
-    "sw_code": "801150",
-    "sw_name": "医药生物",
-    "sw_level": "l1",
-    "trade_date": "2026-12-23",
-    "n_stocks": 479,
-    "n_with_data": 479,
-    "avg_pct_change": -1.89,
-    "vs_market_pct": 0.4,
-    "up_count": 58,
-    "down_count": 417,
-    "up_ratio": 12.1,
-    "med_pe": 34.01,
-    "med_pb": 2.14,
-    "total_mv": 622723264.92,
-    "avg_mv": 1300048.57,
-    "total_amount": 68167310.69,
-    "composite_score": 7.0,
-    "heat_label": "cold",
-    "score_valuation": 0.8,
-    "score_turnover": 6.7,
-    "score_up_ratio": 13.4,
-    "top_gainers": [
-      {
-        "stock_code": "sz300573",
-        "stock_name": "兴齐眼药",
-        "pct_change": 13.23
-      },
-      {
-        "stock_code": "sh603122",
-        "stock_name": "合富中国",
-        "pct_change": 10.04
-      },
-      {
-        "stock_code": "sh603880",
-        "stock_name": "南卫股份",
-        "pct_change": 9.99
-      }
-    ],
-    "top_losers": [
-      {
-        "stock_code": "sz000078",
-        "stock_name": "ST海王",
+        "stock_code": "sz000838",
+        "stock_name": "*ST发展",
         "pct_change": -10.26
       },
       {
-        "stock_code": "sz002082",
-        "stock_name": "ST万邦",
-        "pct_change": -9.96
+        "stock_code": "sh600533",
+        "stock_name": "栖霞建设",
+        "pct_change": -10.0
       },
       {
-        "stock_code": "sh600222",
-        "stock_name": "太龙药业",
-        "pct_change": -9.86
+        "stock_code": "sz002146",
+        "stock_name": "荣盛发展",
+        "pct_change": -10.0
       }
     ],
-    "index_close": 7199.69,
-    "index_pct_change": -1.12,
-    "index_pe": 28.42,
-    "index_pe_ttm": 25.78,
-    "index_pb": 2.58,
-    "index_div_yield": 1.8,
-    "rank": 10
+    "index_close": 1552.08,
+    "index_pct_change": -0.57,
+    "index_pe": 8.26,
+    "index_pe_ttm": 6.87,
+    "index_pb": 0.74,
+    "index_div_yield": 2.21,
+    "rank": 4
   },
   {
     "sw_code": "801080",
     "sw_name": "电子",
     "sw_level": "l1",
-    "trade_date": "2026-12-23",
+    "trade_date": "2026-12-24",
     "n_stocks": 495,
     "n_with_data": 495,
-    "avg_pct_change": -3.48,
-    "vs_market_pct": -1.19,
-    "up_count": 34,
-    "down_count": 460,
-    "up_ratio": 6.9,
-    "med_pe": 48.57,
-    "med_pb": 3.46,
-    "total_mv": 1695536853.36,
-    "avg_mv": 3425326.98,
-    "total_amount": 297352131.51,
-    "composite_score": 6.2,
+    "avg_pct_change": 1.11,
+    "vs_market_pct": 0.6,
+    "up_count": 368,
+    "down_count": 118,
+    "up_ratio": 74.3,
+    "med_pe": 49.98,
+    "med_pb": 3.5,
+    "total_mv": 1713535748.04,
+    "avg_mv": 3461688.38,
+    "total_amount": 248583267.67,
+    "composite_score": 25.4,
     "heat_label": "cold",
-    "score_valuation": 0.8,
-    "score_turnover": 11.3,
-    "score_up_ratio": 6.3,
+    "score_valuation": 1.7,
+    "score_turnover": 0.4,
+    "score_up_ratio": 74.1,
     "top_gainers": [
       {
-        "stock_code": "sz002584",
-        "stock_name": "西陇科学",
+        "stock_code": "sh603626",
+        "stock_name": "科森科技",
         "pct_change": 10.0
       },
       {
-        "stock_code": "sz003043",
-        "stock_name": "华亚智能",
-        "pct_change": 9.99
+        "stock_code": "sz002681",
+        "stock_name": "奋达科技",
+        "pct_change": 9.96
       },
       {
-        "stock_code": "sh600363",
-        "stock_name": "联创光电",
-        "pct_change": 9.97
+        "stock_code": "sz300456",
+        "stock_name": "赛微电子",
+        "pct_change": 9.55
       }
     ],
     "top_losers": [
       {
         "stock_code": "sh688130",
         "stock_name": "晶华微",
-        "pct_change": -20.09
+        "pct_change": -18.42
       },
       {
-        "stock_code": "sz300843",
-        "stock_name": "胜蓝股份",
-        "pct_change": -10.16
+        "stock_code": "sz002055",
+        "stock_name": "ST得润",
+        "pct_change": -9.89
       },
       {
-        "stock_code": "sz002045",
-        "stock_name": "国光电器",
-        "pct_change": -9.98
+        "stock_code": "sh603690",
+        "stock_name": "至纯科技",
+        "pct_change": -6.88
       }
     ],
-    "index_close": 5980.29,
-    "index_pct_change": -3.13,
-    "index_pe": 63.85,
-    "index_pe_ttm": 29.12,
-    "index_pb": 4.83,
+    "index_close": 6046.4,
+    "index_pct_change": 1.11,
+    "index_pe": 64.47,
+    "index_pe_ttm": 29.4,
+    "index_pb": 4.87,
     "index_div_yield": 0.68,
-    "rank": 11
+    "rank": 5
+  },
+  {
+    "sw_code": "801150",
+    "sw_name": "医药生物",
+    "sw_level": "l1",
+    "trade_date": "2026-12-24",
+    "n_stocks": 479,
+    "n_with_data": 479,
+    "avg_pct_change": 0.74,
+    "vs_market_pct": 0.23,
+    "up_count": 285,
+    "down_count": 178,
+    "up_ratio": 59.5,
+    "med_pe": 34.46,
+    "med_pb": 2.17,
+    "total_mv": 625404166.24,
+    "avg_mv": 1305645.44,
+    "total_amount": 66593240.77,
+    "composite_score": 24.0,
+    "heat_label": "cold",
+    "score_valuation": 1.3,
+    "score_turnover": 4.6,
+    "score_up_ratio": 66.1,
+    "top_gainers": [
+      {
+        "stock_code": "sh688265",
+        "stock_name": "南模生物",
+        "pct_change": 20.01
+      },
+      {
+        "stock_code": "sz002172",
+        "stock_name": "澳洋健康",
+        "pct_change": 10.1
+      },
+      {
+        "stock_code": "sh603122",
+        "stock_name": "合富中国",
+        "pct_change": 10.04
+      }
+    ],
+    "top_losers": [
+      {
+        "stock_code": "sz002082",
+        "stock_name": "ST万邦",
+        "pct_change": -8.85
+      },
+      {
+        "stock_code": "sh603880",
+        "stock_name": "南卫股份",
+        "pct_change": -4.96
+      },
+      {
+        "stock_code": "sz300147",
+        "stock_name": "*ST香雪",
+        "pct_change": -4.61
+      }
+    ],
+    "index_close": 7237.0,
+    "index_pct_change": 0.52,
+    "index_pe": 28.5,
+    "index_pe_ttm": 25.86,
+    "index_pb": 2.59,
+    "index_div_yield": 1.79,
+    "rank": 6
+  },
+  {
+    "sw_code": "801050",
+    "sw_name": "有色金属",
+    "sw_level": "l1",
+    "trade_date": "2026-12-24",
+    "n_stocks": 141,
+    "n_with_data": 141,
+    "avg_pct_change": 0.03,
+    "vs_market_pct": -0.48,
+    "up_count": 69,
+    "down_count": 63,
+    "up_ratio": 48.9,
+    "med_pe": 22.41,
+    "med_pb": 2.4,
+    "total_mv": 411917185.83,
+    "avg_mv": 2921398.48,
+    "total_amount": 51797325.37,
+    "composite_score": 23.5,
+    "heat_label": "cold",
+    "score_valuation": 5.5,
+    "score_turnover": 9.2,
+    "score_up_ratio": 55.6,
+    "top_gainers": [
+      {
+        "stock_code": "sz300224",
+        "stock_name": "正海磁材",
+        "pct_change": 6.45
+      },
+      {
+        "stock_code": "sz000795",
+        "stock_name": "英洛华",
+        "pct_change": 5.25
+      },
+      {
+        "stock_code": "sz000603",
+        "stock_name": "盛达资源",
+        "pct_change": 4.17
+      }
+    ],
+    "top_losers": [
+      {
+        "stock_code": "sz002501",
+        "stock_name": "*ST利源",
+        "pct_change": -9.47
+      },
+      {
+        "stock_code": "sz002842",
+        "stock_name": "翔鹭钨业",
+        "pct_change": -8.33
+      },
+      {
+        "stock_code": "sz002378",
+        "stock_name": "章源钨业",
+        "pct_change": -7.61
+      }
+    ],
+    "index_close": 6020.84,
+    "index_pct_change": -0.02,
+    "index_pe": 18.12,
+    "index_pe_ttm": 11.82,
+    "index_pb": 2.34,
+    "index_div_yield": 1.83,
+    "rank": 7
   },
   {
     "sw_code": "801730",
     "sw_name": "电力设备",
     "sw_level": "l1",
-    "trade_date": "2026-12-23",
+    "trade_date": "2026-12-24",
     "n_stocks": 379,
     "n_with_data": 379,
-    "avg_pct_change": -2.6,
-    "vs_market_pct": -0.31,
-    "up_count": 34,
-    "down_count": 344,
-    "up_ratio": 9.0,
-    "med_pe": 34.41,
-    "med_pb": 2.14,
-    "total_mv": 555755455.28,
-    "avg_mv": 1466373.23,
-    "total_amount": 81043488.2,
-    "composite_score": 4.9,
+    "avg_pct_change": 0.22,
+    "vs_market_pct": -0.29,
+    "up_count": 195,
+    "down_count": 173,
+    "up_ratio": 51.5,
+    "med_pe": 35.23,
+    "med_pb": 2.13,
+    "total_mv": 555994880.19,
+    "avg_mv": 1467004.96,
+    "total_amount": 78293155.38,
+    "composite_score": 21.9,
     "heat_label": "cold",
-    "score_valuation": 4.2,
-    "score_turnover": 4.2,
-    "score_up_ratio": 6.3,
+    "score_valuation": 7.6,
+    "score_turnover": 1.7,
+    "score_up_ratio": 56.5,
     "top_gainers": [
       {
-        "stock_code": "sz301502",
-        "stock_name": "华阳智能",
-        "pct_change": 8.27
+        "stock_code": "sz300953",
+        "stock_name": "震裕科技",
+        "pct_change": 17.88
       },
       {
-        "stock_code": "sh603344",
-        "stock_name": "星德胜",
-        "pct_change": 6.19
+        "stock_code": "sh688556",
+        "stock_name": "高测股份",
+        "pct_change": 11.76
       },
       {
-        "stock_code": "sz301669",
-        "stock_name": "sz301669",
-        "pct_change": 4.61
+        "stock_code": "sz301295",
+        "stock_name": "美硕科技",
+        "pct_change": 8.7
       }
     ],
     "top_losers": [
       {
-        "stock_code": "sh603778",
-        "stock_name": "国晟科技",
-        "pct_change": -10.05
-      },
-      {
-        "stock_code": "sz300068",
-        "stock_name": "ST南都",
-        "pct_change": -9.93
-      },
-      {
         "stock_code": "sh600537",
         "stock_name": "*ST亿晶",
-        "pct_change": -9.3
+        "pct_change": -10.26
+      },
+      {
+        "stock_code": "sz002630",
+        "stock_name": "*ST华西",
+        "pct_change": -10.17
+      },
+      {
+        "stock_code": "sh603398",
+        "stock_name": "*ST沐邦",
+        "pct_change": -10.1
       }
     ],
-    "index_close": 6552.42,
-    "index_pct_change": -1.62,
-    "index_pe": 22.15,
-    "index_pe_ttm": 19.45,
+    "index_close": 6550.47,
+    "index_pct_change": -0.03,
+    "index_pe": 22.19,
+    "index_pe_ttm": 19.49,
     "index_pb": 2.25,
     "index_div_yield": 1.89,
+    "rank": 8
+  },
+  {
+    "sw_code": "801194",
+    "sw_name": "保险",
+    "sw_level": "l2",
+    "trade_date": "2026-12-24",
+    "n_stocks": 5,
+    "n_with_data": 5,
+    "avg_pct_change": -0.99,
+    "vs_market_pct": -1.5,
+    "up_count": 0,
+    "down_count": 5,
+    "up_ratio": 0.0,
+    "med_pe": null,
+    "med_pb": null,
+    "total_mv": 273101117.63,
+    "avg_mv": 54620223.53,
+    "total_amount": 4005812.96,
+    "composite_score": 19.7,
+    "heat_label": "cold",
+    "score_valuation": null,
+    "score_turnover": 2.9,
+    "score_up_ratio": 36.4,
+    "top_gainers": [
+      {
+        "stock_code": "sh601319",
+        "stock_name": "中国人保",
+        "pct_change": -0.14
+      },
+      {
+        "stock_code": "sh601628",
+        "stock_name": "中国人寿",
+        "pct_change": -0.75
+      },
+      {
+        "stock_code": "sh601318",
+        "stock_name": "中国平安",
+        "pct_change": -1.09
+      }
+    ],
+    "top_losers": [
+      {
+        "stock_code": "sh601601",
+        "stock_name": "中国太保",
+        "pct_change": -1.66
+      },
+      {
+        "stock_code": "sh601336",
+        "stock_name": "新华保险",
+        "pct_change": -1.3
+      },
+      {
+        "stock_code": "sh601318",
+        "stock_name": "中国平安",
+        "pct_change": -1.09
+      }
+    ],
+    "index_close": 1175.16,
+    "index_pct_change": -1.12,
+    "index_pe": null,
+    "index_pe_ttm": null,
+    "index_pb": null,
+    "index_div_yield": null,
+    "rank": 9
+  },
+  {
+    "sw_code": "801790",
+    "sw_name": "非银金融",
+    "sw_level": "l1",
+    "trade_date": "2026-12-24",
+    "n_stocks": 78,
+    "n_with_data": 78,
+    "avg_pct_change": -0.05,
+    "vs_market_pct": -0.56,
+    "up_count": 31,
+    "down_count": 32,
+    "up_ratio": 39.7,
+    "med_pe": 14.07,
+    "med_pb": 1.02,
+    "total_mv": 629512242.18,
+    "avg_mv": 8070669.77,
+    "total_amount": 16029156.53,
+    "composite_score": 19.0,
+    "heat_label": "cold",
+    "score_valuation": 3.8,
+    "score_turnover": 0.4,
+    "score_up_ratio": 52.7,
+    "top_gainers": [
+      {
+        "stock_code": "sz300773",
+        "stock_name": "拉卡拉",
+        "pct_change": 2.81
+      },
+      {
+        "stock_code": "sz002670",
+        "stock_name": "国盛证券",
+        "pct_change": 1.76
+      },
+      {
+        "stock_code": "sh600120",
+        "stock_name": "浙江东方",
+        "pct_change": 1.4
+      }
+    ],
+    "top_losers": [
+      {
+        "stock_code": "sz000567",
+        "stock_name": "海德股份",
+        "pct_change": -1.78
+      },
+      {
+        "stock_code": "sh601601",
+        "stock_name": "中国太保",
+        "pct_change": -1.66
+      },
+      {
+        "stock_code": "sz000415",
+        "stock_name": "渤海租赁",
+        "pct_change": -1.65
+      }
+    ],
+    "index_close": 1594.45,
+    "index_pct_change": -0.46,
+    "index_pe": 9.26,
+    "index_pe_ttm": 10.94,
+    "index_pb": 1.09,
+    "index_div_yield": 2.61,
+    "rank": 10
+  },
+  {
+    "sw_code": "801160",
+    "sw_name": "公用事业",
+    "sw_level": "l1",
+    "trade_date": "2026-12-24",
+    "n_stocks": 137,
+    "n_with_data": 137,
+    "avg_pct_change": -0.37,
+    "vs_market_pct": -0.88,
+    "up_count": 47,
+    "down_count": 79,
+    "up_ratio": 34.3,
+    "med_pe": 24.81,
+    "med_pb": 1.4,
+    "total_mv": 407574802.31,
+    "avg_mv": 2974998.56,
+    "total_amount": 21688298.53,
+    "composite_score": 18.3,
+    "heat_label": "cold",
+    "score_valuation": 16.0,
+    "score_turnover": 4.2,
+    "score_up_ratio": 34.7,
+    "top_gainers": [
+      {
+        "stock_code": "sz300335",
+        "stock_name": "迪森股份",
+        "pct_change": 4.52
+      },
+      {
+        "stock_code": "sh601619",
+        "stock_name": "嘉泽新能",
+        "pct_change": 3.77
+      },
+      {
+        "stock_code": "sh600578",
+        "stock_name": "京能电力",
+        "pct_change": 3.7
+      }
+    ],
+    "top_losers": [
+      {
+        "stock_code": "sh600157",
+        "stock_name": "永泰能源",
+        "pct_change": -6.5
+      },
+      {
+        "stock_code": "sh603706",
+        "stock_name": "东方环宇",
+        "pct_change": -5.34
+      },
+      {
+        "stock_code": "sz000539",
+        "stock_name": "粤电力A",
+        "pct_change": -5.1
+      }
+    ],
+    "index_close": 2360.5,
+    "index_pct_change": -0.04,
+    "index_pe": 18.07,
+    "index_pe_ttm": 22.43,
+    "index_pb": 1.66,
+    "index_div_yield": 2.75,
+    "rank": 11
+  },
+  {
+    "sw_code": "801950",
+    "sw_name": "煤炭",
+    "sw_level": "l1",
+    "trade_date": "2026-12-24",
+    "n_stocks": 33,
+    "n_with_data": 33,
+    "avg_pct_change": -1.44,
+    "vs_market_pct": -1.95,
+    "up_count": 2,
+    "down_count": 29,
+    "up_ratio": 6.1,
+    "med_pe": 16.79,
+    "med_pb": 1.1,
+    "total_mv": 225970780.37,
+    "avg_mv": 6847599.41,
+    "total_amount": 6875694.19,
+    "composite_score": 4.9,
+    "heat_label": "cold",
+    "score_valuation": 0.4,
+    "score_turnover": 0.8,
+    "score_up_ratio": 13.4,
+    "top_gainers": [
+      {
+        "stock_code": "sh600925",
+        "stock_name": "苏能股份",
+        "pct_change": 0.78
+      },
+      {
+        "stock_code": "sh600792",
+        "stock_name": "云煤能源",
+        "pct_change": 0.31
+      },
+      {
+        "stock_code": "sh600725",
+        "stock_name": "云维股份",
+        "pct_change": 0.0
+      }
+    ],
+    "top_losers": [
+      {
+        "stock_code": "sz000571",
+        "stock_name": "新大洲A",
+        "pct_change": -4.26
+      },
+      {
+        "stock_code": "sh600985",
+        "stock_name": "淮北矿业",
+        "pct_change": -3.53
+      },
+      {
+        "stock_code": "sh600403",
+        "stock_name": "大有能源",
+        "pct_change": -3.24
+      }
+    ],
+    "index_close": 3256.07,
+    "index_pct_change": -1.65,
+    "index_pe": 19.02,
+    "index_pe_ttm": 16.4,
+    "index_pb": 1.85,
+    "index_div_yield": 4.83,
     "rank": 12
   },
   {
     "sw_code": "__market__",
     "sw_name": "全市场",
-    "trade_date": "2026-12-23",
-    "n_stocks": 5575,
-    "n_with_data": 5575,
-    "avg_pct_change": -2.29,
+    "trade_date": "2026-12-24",
+    "n_stocks": 5573,
+    "n_with_data": 5573,
+    "avg_pct_change": 0.51,
     "vs_market_pct": 0,
-    "up_count": 717,
-    "down_count": 4858,
-    "up_ratio": 12.9,
+    "up_count": 2943,
+    "down_count": 2630,
+    "up_ratio": 52.8,
     "med_pe": null,
     "med_pb": null,
     "total_mv": null,
