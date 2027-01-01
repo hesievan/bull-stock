@@ -35273,5 +35273,68 @@
     "display_new_accounts": 99.59,
     "display_new_accounts_month": "2023-08",
     "display_etf_shares": 2493.77
+  },
+  {
+    "trade_date": "2027-01-01",
+    "composite_score": 32.1,
+    "level": "green",
+    "regime": {
+      "label": "冰点",
+      "extreme": null,
+      "structure_break_risk": false
+    },
+    "dimensions": {
+      "valuation": {
+        "score": 18.2,
+        "label": "估值"
+      },
+      "fund": {
+        "score": 54.8,
+        "label": "资金"
+      },
+      "sentiment": {
+        "score": 42.5,
+        "label": "情绪"
+      },
+      "structure": {
+        "score": 29.2,
+        "label": "结构"
+      }
+    },
+    "indicators_v2": {
+      "pe": 20.973999999999997,
+      "buffett": null,
+      "margin_ratio_v2": 0.013074216610948016,
+      "yield_spread": null,
+      "m1_m2_spread": -2.8999999999999995,
+      "southbound": 117.9365,
+      "margin_buy_ratio": 0.053996199034599346,
+      "seal_rate": null,
+      "turnover_m2": null,
+      "turnover": 1.5064075718637029,
+      "futures_discount": -0.011289,
+      "amplitude": 0.012175029814428688,
+      "realized_vol": 0.09170449068034393,
+      "new_high": 0.024193548387096774,
+      "ma_alignment": 0.070743,
+      "breadth": 6.69339
+    },
+    "qvix_display": null,
+    "qvix_components": {
+      "qvix_50": 18.97,
+      "qvix_300": 21.19,
+      "qvix_1000": null,
+      "concentration": null
+    },
+    "engine_version": "v3.0",
+    "engine_mode": "single9",
+    "version": "v2",
+    "updated_at": "2027-01-01 00:00:00",
+    "indicator_count": 12,
+    "composite_score_smoothed": 32.8,
+    "level_smoothed": "green",
+    "display_new_accounts": 99.59,
+    "display_new_accounts_month": "2023-08",
+    "display_etf_shares": 2493.77
   }
 ]

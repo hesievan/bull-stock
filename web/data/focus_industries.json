@@ -24,34 +24,34 @@
     "top_gainers": [
       {
         "stock_code": "sz002936",
-        "stock_name": "郑州银行",
+        "stock_name": "",
         "pct_change": 0.0
       },
       {
         "stock_code": "sh601528",
-        "stock_name": "瑞丰银行",
+        "stock_name": "",
         "pct_change": -0.36
       },
       {
         "stock_code": "sh601860",
-        "stock_name": "紫金银行",
+        "stock_name": "",
         "pct_change": -0.4
       }
     ],
     "top_losers": [
       {
         "stock_code": "sh601825",
-        "stock_name": "沪农商行",
+        "stock_name": "",
         "pct_change": -3.31
       },
       {
         "stock_code": "sh601328",
-        "stock_name": "交通银行",
+        "stock_name": "",
         "pct_change": -2.72
       },
       {
         "stock_code": "sh601009",
-        "stock_name": "南京银行",
+        "stock_name": "",
         "pct_change": -2.46
       }
     ],
@@ -88,34 +88,34 @@
     "top_gainers": [
       {
         "stock_code": "sh600702",
-        "stock_name": "舍得酒业",
+        "stock_name": "",
         "pct_change": 2.31
       },
       {
         "stock_code": "sz002646",
-        "stock_name": "天佑德酒",
+        "stock_name": "",
         "pct_change": 1.7
       },
       {
         "stock_code": "sz000799",
-        "stock_name": "酒鬼酒",
+        "stock_name": "",
         "pct_change": 1.49
       }
     ],
     "top_losers": [
       {
         "stock_code": "sz000995",
-        "stock_name": "皇台酒业",
+        "stock_name": "",
         "pct_change": -2.82
       },
       {
         "stock_code": "sz000596",
-        "stock_name": "古井贡酒",
+        "stock_name": "",
         "pct_change": -2.31
       },
       {
         "stock_code": "sh603369",
-        "stock_name": "今世缘",
+        "stock_name": "",
         "pct_change": -1.14
       }
     ],
@@ -152,34 +152,34 @@
     "top_gainers": [
       {
         "stock_code": "sh603993",
-        "stock_name": "洛阳钼业",
+        "stock_name": "",
         "pct_change": 10.03
       },
       {
         "stock_code": "sh603979",
-        "stock_name": "金诚信",
+        "stock_name": "",
         "pct_change": 10.01
       },
       {
         "stock_code": "sh601168",
-        "stock_name": "西部矿业",
+        "stock_name": "",
         "pct_change": 9.99
       }
     ],
     "top_losers": [
       {
         "stock_code": "sz002501",
-        "stock_name": "*ST利源",
+        "stock_name": "",
         "pct_change": -10.71
       },
       {
         "stock_code": "sz000795",
-        "stock_name": "英洛华",
+        "stock_name": "",
         "pct_change": -5.02
       },
       {
         "stock_code": "sz000975",
-        "stock_name": "山金国际",
+        "stock_name": "",
         "pct_change": -2.19
       }
     ],
@@ -216,34 +216,34 @@
     "top_gainers": [
       {
         "stock_code": "sz000729",
-        "stock_name": "燕京啤酒",
+        "stock_name": "",
         "pct_change": 8.0
       },
       {
         "stock_code": "sh600084",
-        "stock_name": "*ST尼雅",
+        "stock_name": "",
         "pct_change": 4.29
       },
       {
         "stock_code": "sz002582",
-        "stock_name": "好想你",
+        "stock_name": "",
         "pct_change": 3.61
       }
     ],
     "top_losers": [
       {
         "stock_code": "sh605300",
-        "stock_name": "佳禾食品",
+        "stock_name": "",
         "pct_change": -10.03
       },
       {
         "stock_code": "sh600381",
-        "stock_name": "*ST春天",
+        "stock_name": "",
         "pct_change": -3.17
       },
       {
         "stock_code": "sz000995",
-        "stock_name": "皇台酒业",
+        "stock_name": "",
         "pct_change": -2.82
       }
     ],
@@ -280,34 +280,34 @@
     "top_gainers": [
       {
         "stock_code": "sh601318",
-        "stock_name": "中国平安",
+        "stock_name": "",
         "pct_change": 0.78
       },
       {
         "stock_code": "sh601628",
-        "stock_name": "中国人寿",
+        "stock_name": "",
         "pct_change": 0.78
       },
       {
         "stock_code": "sh601336",
-        "stock_name": "新华保险",
+        "stock_name": "",
         "pct_change": 0.52
       }
     ],
     "top_losers": [
       {
         "stock_code": "sh601601",
-        "stock_name": "中国太保",
+        "stock_name": "",
         "pct_change": -0.24
       },
       {
         "stock_code": "sh601319",
-        "stock_name": "中国人保",
+        "stock_name": "",
         "pct_change": -0.13
       },
       {
         "stock_code": "sh601336",
-        "stock_name": "新华保险",
+        "stock_name": "",
         "pct_change": 0.52
       }
     ],
@@ -344,34 +344,34 @@
     "top_gainers": [
       {
         "stock_code": "sz000573",
-        "stock_name": "粤宏远A",
+        "stock_name": "",
         "pct_change": 9.99
       },
       {
         "stock_code": "sh600665",
-        "stock_name": "天地源",
+        "stock_name": "",
         "pct_change": 7.49
       },
       {
         "stock_code": "sh600895",
-        "stock_name": "张江高科",
+        "stock_name": "",
         "pct_change": 6.34
       }
     ],
     "top_losers": [
       {
         "stock_code": "sz000926",
-        "stock_name": "福星股份",
+        "stock_name": "",
         "pct_change": -10.81
       },
       {
         "stock_code": "sz000797",
-        "stock_name": "中国武夷",
+        "stock_name": "",
         "pct_change": -10.19
       },
       {
         "stock_code": "sh600325",
-        "stock_name": "华发股份",
+        "stock_name": "",
         "pct_change": -10.1
       }
     ],
@@ -408,34 +408,34 @@
     "top_gainers": [
       {
         "stock_code": "sz300773",
-        "stock_name": "拉卡拉",
+        "stock_name": "",
         "pct_change": 4.44
       },
       {
         "stock_code": "sz000935",
-        "stock_name": "四川双马",
+        "stock_name": "",
         "pct_change": 3.51
       },
       {
         "stock_code": "sz002647",
-        "stock_name": "仁东控股",
+        "stock_name": "",
         "pct_change": 3.49
       }
     ],
     "top_losers": [
       {
         "stock_code": "sh600053",
-        "stock_name": "*ST九鼎",
+        "stock_name": "",
         "pct_change": -10.02
       },
       {
         "stock_code": "sh600901",
-        "stock_name": "江苏金租",
+        "stock_name": "",
         "pct_change": -2.36
       },
       {
         "stock_code": "sz000776",
-        "stock_name": "广发证券",
+        "stock_name": "",
         "pct_change": -0.58
       }
     ],
@@ -472,34 +472,34 @@
     "top_gainers": [
       {
         "stock_code": "sz301557",
-        "stock_name": "常友科技",
+        "stock_name": "",
         "pct_change": 20.0
       },
       {
         "stock_code": "sh603063",
-        "stock_name": "禾望电气",
+        "stock_name": "",
         "pct_change": 10.02
       },
       {
         "stock_code": "sz001208",
-        "stock_name": "华菱线缆",
+        "stock_name": "",
         "pct_change": 10.0
       }
     ],
     "top_losers": [
       {
         "stock_code": "sz301030",
-        "stock_name": "*ST仕净",
+        "stock_name": "",
         "pct_change": -19.79
       },
       {
         "stock_code": "sz300477",
-        "stock_name": "ST合纵",
+        "stock_name": "",
         "pct_change": -18.63
       },
       {
         "stock_code": "sz300068",
-        "stock_name": "ST南都",
+        "stock_name": "",
         "pct_change": -14.29
       }
     ],
@@ -536,34 +536,34 @@
     "top_gainers": [
       {
         "stock_code": "sz000669",
-        "stock_name": "ST金鸿",
+        "stock_name": "",
         "pct_change": 6.67
       },
       {
         "stock_code": "sz300483",
-        "stock_name": "首华燃气",
+        "stock_name": "",
         "pct_change": 4.28
       },
       {
         "stock_code": "sz000155",
-        "stock_name": "川能动力",
+        "stock_name": "",
         "pct_change": 4.12
       }
     ],
     "top_losers": [
       {
         "stock_code": "sz300335",
-        "stock_name": "迪森股份",
+        "stock_name": "",
         "pct_change": -5.57
       },
       {
         "stock_code": "sh603689",
-        "stock_name": "皖天然气",
+        "stock_name": "",
         "pct_change": -4.21
       },
       {
         "stock_code": "sz000692",
-        "stock_name": "惠天热电",
+        "stock_name": "",
         "pct_change": -2.53
       }
     ],
@@ -600,34 +600,34 @@
     "top_gainers": [
       {
         "stock_code": "sh600123",
-        "stock_name": "兰花科创",
+        "stock_name": "",
         "pct_change": 3.44
       },
       {
         "stock_code": "sh601001",
-        "stock_name": "晋控煤业",
+        "stock_name": "",
         "pct_change": 2.26
       },
       {
         "stock_code": "sz002128",
-        "stock_name": "电投能源",
+        "stock_name": "",
         "pct_change": 2.22
       }
     ],
     "top_losers": [
       {
         "stock_code": "sh601088",
-        "stock_name": "中国神华",
+        "stock_name": "",
         "pct_change": -0.64
       },
       {
         "stock_code": "sh600408",
-        "stock_name": "安泰集团",
+        "stock_name": "",
         "pct_change": 0.0
       },
       {
         "stock_code": "sh601918",
-        "stock_name": "新集能源",
+        "stock_name": "",
         "pct_change": 0.0
       }
     ],
@@ -664,34 +664,34 @@
     "top_gainers": [
       {
         "stock_code": "sh688607",
-        "stock_name": "康众医疗",
+        "stock_name": "",
         "pct_change": 20.01
       },
       {
         "stock_code": "sh688105",
-        "stock_name": "诺唯赞",
+        "stock_name": "",
         "pct_change": 11.96
       },
       {
         "stock_code": "sh688046",
-        "stock_name": "药康生物",
+        "stock_name": "",
         "pct_change": 11.03
       }
     ],
     "top_losers": [
       {
         "stock_code": "sz300430",
-        "stock_name": "*ST益通",
+        "stock_name": "",
         "pct_change": -19.89
       },
       {
         "stock_code": "sz000590",
-        "stock_name": "古汉医药",
+        "stock_name": "",
         "pct_change": -10.04
       },
       {
         "stock_code": "sz000078",
-        "stock_name": "ST海王",
+        "stock_name": "",
         "pct_change": -7.04
       }
     ],
@@ -728,34 +728,34 @@
     "top_gainers": [
       {
         "stock_code": "sh688262",
-        "stock_name": "国芯科技",
+        "stock_name": "",
         "pct_change": 19.99
       },
       {
         "stock_code": "sz300115",
-        "stock_name": "长盈精密",
+        "stock_name": "",
         "pct_change": 17.1
       },
       {
         "stock_code": "sh688107",
-        "stock_name": "安路科技",
+        "stock_name": "",
         "pct_change": 16.48
       }
     ],
     "top_losers": [
       {
         "stock_code": "sz002045",
-        "stock_name": "国光电器",
+        "stock_name": "",
         "pct_change": -8.28
       },
       {
         "stock_code": "sh600363",
-        "stock_name": "联创光电",
+        "stock_name": "",
         "pct_change": -6.6
       },
       {
         "stock_code": "sh688130",
-        "stock_name": "晶华微",
+        "stock_name": "",
         "pct_change": -3.64
       }
     ],

@@ -1,88 +1,88 @@
 {
-  "trade_date": "2026-12-31",
-  "generated_at": "2026-12-31 00:00:00",
+  "trade_date": "2027-01-01",
+  "generated_at": "2027-01-01 00:00:00",
   "steps": {
     "init_db": {
       "status": "OK",
       "detail": "",
-      "elapsed": 0.0012707710266113281
+      "elapsed": 0.0011038780212402344
     },
     "S1_index": {
       "status": "OK",
       "detail": "",
-      "elapsed": 20.948708534240723
+      "elapsed": 28.1575448513031
     },
     "S2_market": {
       "status": "OK",
       "detail": "",
-      "elapsed": 7.755542278289795
+      "elapsed": 3.9161694049835205
     },
     "S25_index_pe": {
-      "status": "OK",
-      "detail": "",
-      "elapsed": 0.02240777015686035
+      "status": "SKIPPED",
+      "detail": "no data needed",
+      "elapsed": 0.01759505271911621
     },
     "S26_circ_mv": {
-      "status": "OK",
-      "detail": "",
-      "elapsed": 0.004731416702270508
+      "status": "SKIPPED",
+      "detail": "no data needed",
+      "elapsed": 0.0009381771087646484
     },
     "S26b_total_mv": {
-      "status": "OK",
-      "detail": "",
-      "elapsed": 0.0047969818115234375
+      "status": "SKIPPED",
+      "detail": "no data needed",
+      "elapsed": 0.0008466243743896484
     },
     "S27_updown": {
-      "status": "OK",
-      "detail": "",
-      "elapsed": 0.008502721786499023
+      "status": "SKIPPED",
+      "detail": "no data needed",
+      "elapsed": 0.0007526874542236328
     },
     "S28_limit": {
-      "status": "OK",
-      "detail": "",
-      "elapsed": 0.007737636566162109
+      "status": "SKIPPED",
+      "detail": "no data needed",
+      "elapsed": 0.0007355213165283203
     },
     "S29_below_net": {
-      "status": "OK",
-      "detail": "",
-      "elapsed": 0.00791025161743164
+      "status": "SKIPPED",
+      "detail": "no data needed",
+      "elapsed": 0.0007693767547607422
     },
     "S30_ma_alignment": {
-      "status": "OK",
-      "detail": "",
-      "elapsed": 4.557481288909912
+      "status": "SKIPPED",
+      "detail": "no data needed",
+      "elapsed": 0.0007622241973876953
     },
     "S30b_new_high": {
-      "status": "OK",
-      "detail": "",
-      "elapsed": 1.5143473148345947
+      "status": "SKIPPED",
+      "detail": "no data needed",
+      "elapsed": 0.0007793903350830078
     },
     "S30c_turnover": {
-      "status": "OK",
-      "detail": "",
-      "elapsed": 0.005484819412231445
+      "status": "SKIPPED",
+      "detail": "no data needed",
+      "elapsed": 0.0010821819305419922
     },
     "S31_qvix": {
       "status": "OK",
       "detail": "",
-      "elapsed": 2.3220672607421875
+      "elapsed": 4.613422632217407
     },
     "S31b_seal_rate": {
-      "status": "OK",
-      "detail": "",
-      "elapsed": 0.03189277648925781
+      "status": "SKIPPED",
+      "detail": "no data needed",
+      "elapsed": 0.0012879371643066406
     },
     "S31c_index_pe": {
-      "status": "OK",
-      "detail": "",
-      "elapsed": 0.3648035526275635
+      "status": "SKIPPED",
+      "detail": "no data needed",
+      "elapsed": 0.5835921764373779
     },
     "precompute_staleness": [
       {
         "table": "daily_updown",
         "desc": "涨跌家数比",
         "latest_date": "2026-12-31",
-        "gap_days": 0,
+        "gap_days": 1,
         "max_gap_days": 5,
         "stale": false,
         "has_fallback": true,
@@ -92,7 +92,7 @@
         "table": "daily_limit",
         "desc": "涨停/跌停",
         "latest_date": "2026-12-31",
-        "gap_days": 0,
+        "gap_days": 1,
         "max_gap_days": 5,
         "stale": false,
         "has_fallback": true,
@@ -102,7 +102,7 @@
         "table": "daily_below_net",
         "desc": "破净率",
         "latest_date": "2026-12-31",
-        "gap_days": 0,
+        "gap_days": 1,
         "max_gap_days": 5,
         "stale": false,
         "has_fallback": true,
@@ -112,7 +112,7 @@
         "table": "daily_ma_alignment",
         "desc": "MA排列比",
         "latest_date": "2026-12-31",
-        "gap_days": 0,
+        "gap_days": 1,
         "max_gap_days": 5,
         "stale": false,
         "has_fallback": false,
@@ -122,7 +122,7 @@
         "table": "daily_new_high",
         "desc": "创新高占比",
         "latest_date": "2026-12-31",
-        "gap_days": 0,
+        "gap_days": 1,
         "max_gap_days": 5,
         "stale": false,
         "has_fallback": true,
@@ -132,7 +132,7 @@
         "table": "daily_turnover",
         "desc": "换手率(10年窗口)",
         "latest_date": "2026-12-31",
-        "gap_days": 0,
+        "gap_days": 1,
         "max_gap_days": 5,
         "stale": false,
         "has_fallback": true,
@@ -142,7 +142,7 @@
         "table": "daily_seal_rate",
         "desc": "涨停封板率",
         "latest_date": "2026-12-31",
-        "gap_days": 0,
+        "gap_days": 1,
         "max_gap_days": 5,
         "stale": false,
         "has_fallback": true,
@@ -152,7 +152,7 @@
         "table": "daily_circ_mv",
         "desc": "流通市值",
         "latest_date": "2026-12-31",
-        "gap_days": 0,
+        "gap_days": 1,
         "max_gap_days": 5,
         "stale": false,
         "has_fallback": false,
@@ -161,27 +161,27 @@
       {
         "table": "daily_hsgt_south",
         "desc": "南向净买额",
-        "latest_date": "2026-12-29",
-        "gap_days": 2,
+        "latest_date": "2026-09-30",
+        "gap_days": 93,
         "max_gap_days": 5,
-        "stale": false,
+        "stale": true,
         "has_fallback": true,
         "step": "S24f"
       },
       {
         "table": "daily_futures_basis",
         "desc": "IF基差",
-        "latest_date": "2026-12-29",
-        "gap_days": 2,
+        "latest_date": "2026-09-30",
+        "gap_days": 93,
         "max_gap_days": 5,
-        "stale": false,
+        "stale": true,
         "has_fallback": true,
         "step": "S24g"
       },
       {
         "table": "qvix_daily",
         "desc": "QVIX恐慌",
-        "latest_date": "2026-12-31",
+        "latest_date": "2027-01-01",
         "gap_days": 0,
         "max_gap_days": 5,
         "stale": false,
@@ -192,7 +192,7 @@
         "table": "index_daily_pe",
         "desc": "指数PE中位数",
         "latest_date": "2026-12-31",
-        "gap_days": 0,
+        "gap_days": 1,
         "max_gap_days": 5,
         "stale": false,
         "has_fallback": false,
@@ -202,79 +202,79 @@
     "S24_precompute_check": {
       "status": "OK",
       "detail": "",
-      "elapsed": 0.007032155990600586
+      "elapsed": 0.006163358688354492
     },
     "S24c_m2": {
       "status": "OK",
       "detail": "",
-      "elapsed": 0.0010106563568115234
+      "elapsed": 0.0009355545043945312
     },
     "S24d_m1": {
       "status": "OK",
       "detail": "",
-      "elapsed": 0.0009808540344238281
+      "elapsed": 0.0007646083831787109
     },
     "S24f_south": {
       "status": "OK",
       "detail": "",
-      "elapsed": 7.007436990737915
+      "elapsed": 8.748659372329712
     },
     "S24g_futures": {
       "status": "OK",
       "detail": "",
-      "elapsed": 1.2885351181030273
+      "elapsed": 1.6690537929534912
     },
     "S24h_accounts": {
       "status": "OK",
       "detail": "",
-      "elapsed": 0.6898000240325928
+      "elapsed": 0.5205764770507812
     },
     "S24i_etf_flow": {
       "status": "SKIPPED",
       "detail": "no data needed",
-      "elapsed": 8.6713125705719
+      "elapsed": 9.095929861068726
     },
     "S3_margin": {
       "status": "OK",
       "detail": "",
-      "elapsed": 0.3504488468170166
+      "elapsed": 1.6917345523834229
     },
     "S3_bond_yield": {
       "status": "OK",
       "detail": "",
-      "elapsed": 4.846587657928467
+      "elapsed": 4.518333196640015
     },
     "S3_tushare": {
       "status": "OK",
       "detail": "",
-      "elapsed": 5.205214738845825
+      "elapsed": 6.224949598312378
     },
     "S3_shenwan": {
       "status": "OK",
       "detail": "",
-      "elapsed": 8.37073302268982
+      "elapsed": 13.143606901168823
     },
     "S3_industry": {
       "status": "OK",
       "detail": "",
-      "elapsed": 0.0010762214660644531
+      "elapsed": 0.0009834766387939453
     },
     "S5_calc": {
       "status": "OK",
       "detail": "",
-      "elapsed": 5.855270624160767
+      "elapsed": 0.7863495349884033
     },
     "S55_index_heat": {
       "status": "OK",
       "detail": "",
-      "elapsed": 0.10033988952636719
+      "elapsed": 0.10052680969238281
     }
   },
-  "n_ok": 28,
+  "n_ok": 17,
   "n_failed": 0,
-  "n_skipped": 1,
+  "n_skipped": 12,
   "schema_version": 15,
   "python_version": "3.12.16",
   "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
-  "memory_mb": 587.8984375
+  "memory_mb": 145.70703125
 }
